@@ -150,7 +150,7 @@
         {
             "@type": "dcat:Distribution",
             "title": "CTA L Rail Stops (cleaned)",
-            "accessURL": "INSERT",
+            "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/cta_stations_cleaned.csv",
             "downloadURL": "https://data.cityofchicago.org/Transportation/CTA-System-Information-List-of-L-Stops/8pix-ypme/data_preview",
             "mediaType": "text/csv",
             "format": "CSV"
@@ -230,7 +230,7 @@
         {
             "@type": "dcat:Distribution",
             "title": "CTA L Rail Lines (cleaned)",
-            "accessURL": "INSERT",
+            "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/cta_raillines_cleaned.csv",
             "downloadURL": "https://data.cityofchicago.org/Transportation/CTA-L-Rail-Lines/xbyr-jnvx/about_data",
             "mediaType": "text/csv",
             "format": "CSV"
