@@ -1,0 +1,286 @@
+[
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "area_numbe",
+    "newColumnName": "community_area_num",
+    "description": "Rename column area_numbe to community_area_num"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "community",
+    "newColumnName": "community_area",
+    "description": "Rename column community to community_area"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "community_area",
+    "expression": "grel:value.toUppercase().replace(/\\s+/, \" \").trim().replace(/^OHARE$/, \"O'HARE\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Uppercase community area names; OHARE -> O'HARE to match the Health Atlas"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "shape_area",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Make shape_area (square feet) numeric"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "community_area_num",
+    "expression": "grel:cross(value, \"cta_stations_merged\", \"community_area_num\").length()",
+    "onError": "set-to-blank",
+    "newColumnName": "cta_station_count",
+    "columnInsertIndex": 3,
+    "description": "Number of 'L' stations in the area"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "community_area_num",
+    "expression": "grel:filter(cross(value, \"cta_stations_merged\", \"community_area_num\"), s, toString(s.cells[\"ada_accessible\"].value) == \"true\").length()",
+    "onError": "set-to-blank",
+    "newColumnName": "cta_ada_station_count",
+    "columnInsertIndex": 4,
+    "description": "Number of ADA-accessible stations"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "community_area_num",
+    "expression": "grel:filter(cross(value, \"cta_stations_merged\", \"community_area_num\"), s, toString(s.cells[\"has_24hr_service\"].value) == \"true\").length()",
+    "onError": "set-to-blank",
+    "newColumnName": "cta_24hr_station_count",
+    "columnInsertIndex": 5,
+    "description": "Number of stations served by a 24-hour line"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "community_area_num",
+    "expression": "grel:with(cross(value, \"cta_stations_merged\", \"community_area_num\"), rows, join(forEach(filter([\"red\", \"blue\", \"green\", \"brown\", \"purple\", \"yellow\", \"pink\", \"orange\"], c, filter(rows, s, toString(s.cells[c].value) == \"true\").length() > 0), c, c.toTitlecase()), \", \"))",
+    "onError": "set-to-blank",
+    "newColumnName": "cta_lines_served",
+    "columnInsertIndex": 6,
+    "description": "'L' lines with a station in the area"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "community_area_num",
+    "expression": "grel:join(sort(forEach(cross(value, \"cta_stations_merged\", \"community_area_num\"), s, s.cells[\"station_full_name\"].value)), \"; \")",
+    "onError": "set-to-blank",
+    "newColumnName": "cta_station_names",
+    "columnInsertIndex": 7,
+    "description": "Names of the stations in the area"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "community_area_num",
+    "expression": "grel:cross(value, \"cta_raillines_cleaned\", \"community_area_num\").length()",
+    "onError": "set-to-blank",
+    "newColumnName": "rail_segment_count",
+    "columnInsertIndex": 8,
+    "description": "Rail segments whose label point is in the area"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "community_area_num",
+    "expression": "grel:round(sum(forEach(cross(value, \"cta_raillines_cleaned\", \"community_area_num\"), g, toNumber(g.cells[\"segment_length_mi\"].value))) * 100) / 100.0",
+    "onError": "set-to-blank",
+    "newColumnName": "rail_miles_approx",
+    "columnInsertIndex": 9,
+    "description": "Approximate miles of track in the area"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "community_area_num",
+    "expression": "grel:filter(cross(value, \"cta_raillines_cleaned\", \"community_area_num\"), g, g.cells[\"track_type\"].value == \"Subway\").length() > 0",
+    "onError": "set-to-blank",
+    "newColumnName": "rail_has_subway",
+    "columnInsertIndex": 10,
+    "description": "True if any rail segment in the area is subway"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "cta_lines_served",
+    "expression": "grel:if(isBlank(value), 0, value.split(\", \").length())",
+    "onError": "set-to-blank",
+    "newColumnName": "cta_lines_count",
+    "columnInsertIndex": 7,
+    "description": "Number of different 'L' lines with a station in the area"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "cta_station_count",
+    "expression": "grel:value > 0",
+    "onError": "set-to-blank",
+    "newColumnName": "has_cta_rail_station",
+    "columnInsertIndex": 12,
+    "description": "True if the area has at least one 'L' station"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "rail_segment_count",
+    "expression": "grel:and(value > 0, cells[\"cta_station_count\"].value == 0)",
+    "onError": "set-to-blank",
+    "newColumnName": "rail_passes_no_station",
+    "columnInsertIndex": 13,
+    "description": "True if track runs through the area but there is no station"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "shape_area",
+    "expression": "grel:round(value / 27878400.0 * 1000) / 1000.0",
+    "onError": "set-to-blank",
+    "newColumnName": "area_sq_mi",
+    "columnInsertIndex": 3,
+    "description": "Area in square miles (square feet / 27,878,400), rounded to 3 decimals"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "cta_station_count",
+    "expression": "grel:round(value / cells[\"area_sq_mi\"].value * 1000) / 1000.0",
+    "onError": "set-to-blank",
+    "newColumnName": "cta_stations_per_sq_mi",
+    "columnInsertIndex": 15,
+    "description": "'L' stations per square mile"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "cta_station_names",
+    "expression": "grel:if(isBlank(value), \"\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Blank -> empty text"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "cta_lines_served",
+    "expression": "grel:if(isBlank(value), \"\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Blank -> empty text"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "community_area_num",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Make the join key numeric"
+  },
+  {
+    "op": "core/row-reorder",
+    "mode": "row-based",
+    "description": "Sort by community area number",
+    "sorting": {
+      "criteria": [
+        {
+          "valueType": "number",
+          "column": "community_area_num",
+          "blankPosition": 2,
+          "errorPosition": 1,
+          "reverse": false,
+          "caseSensitive": false
+        }
+      ]
+    }
+  },
+  {
+    "op": "core/column-reorder",
+    "columnNames": [
+      "community_area_num",
+      "community_area",
+      "area_sq_mi",
+      "cta_station_count",
+      "cta_ada_station_count",
+      "cta_24hr_station_count",
+      "cta_lines_served",
+      "cta_lines_count",
+      "cta_station_names",
+      "rail_segment_count",
+      "rail_miles_approx",
+      "rail_has_subway",
+      "has_cta_rail_station",
+      "rail_passes_no_station",
+      "cta_stations_per_sq_mi"
+    ],
+    "description": "Final column order (drops shape_area)"
+  }
+]

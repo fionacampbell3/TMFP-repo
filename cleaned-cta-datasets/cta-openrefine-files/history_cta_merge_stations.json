@@ -1,0 +1,15 @@
+[
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "orange",
+    "expression": "grel:with(filter([\"red\", \"blue\", \"green\", \"brown\", \"purple\", \"yellow\", \"pink\", \"orange\"], c, filter(cross(c, \"cta_raillines_cleaned\", \"line_colors\"), seg, toString(seg.cells[\"owl_24hr_service\"].value) == \"true\").length() > 0), owl, filter(owl, c, toString(cells[c].value) == \"true\").length() > 0)",
+    "onError": "set-to-blank",
+    "newColumnName": "has_24hr_service",
+    "columnInsertIndex": 21,
+    "description": "True if the station serves a line with 24-hour owl service. Owl lines are found by crossing into cta_raillines_cleaned on segments that carry only that one line color"
+  }
+]

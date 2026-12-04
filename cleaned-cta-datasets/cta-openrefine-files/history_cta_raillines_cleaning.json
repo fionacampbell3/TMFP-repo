@@ -1,0 +1,302 @@
+[
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Name",
+    "expression": "grel:value.replace(/\\s+/, \" \").trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Collapse repeated whitespace and trim in Name"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "BRANCH",
+    "expression": "grel:value.replace(/\\s+/, \" \").trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Collapse repeated whitespace and trim in BRANCH"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "DESCRIPTIO",
+    "expression": "grel:value.replace(/\\s+/, \" \").trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Collapse repeated whitespace and trim in DESCRIPTIO"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "TYPE",
+    "expression": "grel:value.replace(/\\s+/, \" \").trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Collapse repeated whitespace and trim in TYPE"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "X",
+    "newColumnName": "lon",
+    "description": "Rename column X to lon"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Y",
+    "newColumnName": "lat",
+    "description": "Rename column Y to lat"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Name",
+    "newColumnName": "lines",
+    "description": "Rename column Name to lines"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "ALT_LEGEND",
+    "newColumnName": "alt_legend",
+    "description": "Rename column ALT_LEGEND to alt_legend"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "BRANCH",
+    "newColumnName": "branch",
+    "description": "Rename column BRANCH to branch"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "DESCRIPTIO",
+    "newColumnName": "segment",
+    "description": "Rename column DESCRIPTIO to segment"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "LEGEND",
+    "newColumnName": "legend",
+    "description": "Rename column LEGEND to legend"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "OWL",
+    "newColumnName": "owl_24hr_service",
+    "description": "Rename column OWL to owl_24hr_service"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "SHAPE.LEN",
+    "newColumnName": "segment_length_ft",
+    "description": "Rename column SHAPE.LEN to segment_length_ft"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "TYPE",
+    "newColumnName": "track_type",
+    "description": "Rename column TYPE to track_type"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "lon",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Make longitude numeric"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "lat",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Make latitude numeric"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "owl_24hr_service",
+    "expression": "grel:toString(value) == \"1\"",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "OWL 1/0 -> true/false"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "segment_length_ft",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Make segment length numeric"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "segment_length_ft",
+    "expression": "grel:round(value / 5280.0 * 1000) / 1000.0",
+    "onError": "set-to-blank",
+    "newColumnName": "segment_length_mi",
+    "columnInsertIndex": 13,
+    "description": "Segment length in miles (feet / 5280)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "lines",
+    "expression": "grel:join(filter([\"red\", \"blue\", \"green\", \"brown\", \"purple\", \"yellow\", \"pink\", \"orange\"], c, value.toLowercase().contains(c)), \", \")",
+    "onError": "set-to-blank",
+    "newColumnName": "line_colors",
+    "columnInsertIndex": 4,
+    "description": "Standardized lowercase line colors on the segment, e.g. 'brown, purple, red'"
+  },
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "lat",
+    "urlExpression": "grel:\"https://data.cityofchicago.org/resource/igwz-8jzy.json?$select=area_numbe,community&$where=\" + escape(\"intersects(the_geom,'POINT (\" + cells[\"lon\"].value + \" \" + cells[\"lat\"].value + \")')\", \"url\")",
+    "onError": "set-to-blank",
+    "newColumnName": "ca_json",
+    "columnInsertIndex": 15,
+    "delay": 300,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "user-agent",
+        "value": "OpenRefine 3.8 (IS477 CTA project)"
+      },
+      {
+        "name": "accept",
+        "value": "*/*"
+      }
+    ],
+    "description": "Look up the community area containing each point (City of Chicago API)"
+  },
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "lat",
+    "urlExpression": "grel:\"https://data.cityofchicago.org/resource/y6yq-dbs2.json?$select=pri_neigh&$where=\" + escape(\"intersects(the_geom,'POINT (\" + cells[\"lon\"].value + \" \" + cells[\"lat\"].value + \")')\", \"url\")",
+    "onError": "set-to-blank",
+    "newColumnName": "nb_json",
+    "columnInsertIndex": 16,
+    "delay": 300,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "user-agent",
+        "value": "OpenRefine 3.8 (IS477 CTA project)"
+      },
+      {
+        "name": "accept",
+        "value": "*/*"
+      }
+    ],
+    "description": "Look up the neighborhood containing each point (City of Chicago API)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "ca_json",
+    "expression": "grel:with(value.parseJson(), a, if(a.length() > 0, a[0][\"area_numbe\"], null))",
+    "onError": "set-to-blank",
+    "newColumnName": "community_area_num",
+    "columnInsertIndex": 17,
+    "description": "Community area number (blank if outside Chicago)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "ca_json",
+    "expression": "grel:with(value.parseJson(), a, if(a.length() > 0, a[0][\"community\"].toUppercase().replace(/\\s+/, \" \").trim().replace(/^OHARE$/, \"O'HARE\"), null))",
+    "onError": "set-to-blank",
+    "newColumnName": "community_area",
+    "columnInsertIndex": 18,
+    "description": "Community area name, uppercase, OHARE spelled O'HARE to match the Health Atlas"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "nb_json",
+    "expression": "grel:with(value.parseJson(), a, if(a.length() > 0, a[0][\"pri_neigh\"].toUppercase().replace(/\\s+/, \" \").trim(), null))",
+    "onError": "set-to-blank",
+    "newColumnName": "neighborhood",
+    "columnInsertIndex": 19,
+    "description": "Neighborhood name (98 neighborhoods), uppercase"
+  },
+  {
+    "op": "core/column-reorder",
+    "columnNames": [
+      "lon",
+      "lat",
+      "lines",
+      "line_colors",
+      "alt_legend",
+      "branch",
+      "segment",
+      "legend",
+      "owl_24hr_service",
+      "segment_length_ft",
+      "track_type",
+      "segment_length_mi",
+      "community_area_num",
+      "community_area",
+      "neighborhood"
+    ],
+    "description": "Drop redundant columns (Z always 0, SHAPE always 'Polyline', Field_1 and LINES are copies of Name) and the API response columns"
+  }
+]

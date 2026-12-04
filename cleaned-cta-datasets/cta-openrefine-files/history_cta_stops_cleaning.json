@@ -1,0 +1,523 @@
+[
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "STOP_NAME",
+    "expression": "grel:value.replace(/\\s+/, \" \").trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Collapse repeated whitespace and trim in STOP_NAME"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "STATION_NAME",
+    "expression": "grel:value.replace(/\\s+/, \" \").trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Collapse repeated whitespace and trim in STATION_NAME"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "STATION_DESCRIPTIVE_NAME",
+    "expression": "grel:value.replace(/\\s+/, \" \").trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Collapse repeated whitespace and trim in STATION_DESCRIPTIVE_NAME"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "DIRECTION_ID",
+    "expression": "grel:value.replace(/\\s+/, \" \").trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Collapse repeated whitespace and trim in DIRECTION_ID"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Location",
+    "expression": "grel:value.replace(/[()\\s]/, \"\").split(\",\")[0].toNumber()",
+    "onError": "set-to-blank",
+    "newColumnName": "lat",
+    "columnInsertIndex": 16,
+    "description": "Parse latitude out of the Location text"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Location",
+    "expression": "grel:value.replace(/[()\\s]/, \"\").split(\",\")[1].toNumber()",
+    "onError": "set-to-blank",
+    "newColumnName": "lon",
+    "columnInsertIndex": 17,
+    "description": "Parse longitude out of the Location text"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "RED",
+    "newColumnName": "red",
+    "description": "Rename column RED to red"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "BLUE",
+    "newColumnName": "blue",
+    "description": "Rename column BLUE to blue"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "G",
+    "newColumnName": "green",
+    "description": "Rename column G to green"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "BRN",
+    "newColumnName": "brown",
+    "description": "Rename column BRN to brown"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "P",
+    "newColumnName": "purple",
+    "description": "Rename column P to purple"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Y",
+    "newColumnName": "yellow",
+    "description": "Rename column Y to yellow"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Pnk",
+    "newColumnName": "pink",
+    "description": "Rename column Pnk to pink"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "O",
+    "newColumnName": "orange",
+    "description": "Rename column O to orange"
+  },
+  {
+    "op": "core/column-move",
+    "columnName": "MAP_ID",
+    "index": 0,
+    "description": "Move column MAP_ID to position 0"
+  },
+  {
+    "op": "core/row-reorder",
+    "mode": "row-based",
+    "description": "Sort rows by station ID (MAP_ID)",
+    "sorting": {
+      "criteria": [
+        {
+          "valueType": "string",
+          "column": "MAP_ID",
+          "blankPosition": 2,
+          "errorPosition": 1,
+          "reverse": false,
+          "caseSensitive": false
+        }
+      ]
+    }
+  },
+  {
+    "op": "core/blank-down",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "MAP_ID",
+    "description": "Blank down cells in column MAP_ID"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "red",
+    "expression": "grel:filter(row.record.cells[\"red\"].value, v, toString(v) == \"true\").length() > 0",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level red: true if any platform of the station is true"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "blue",
+    "expression": "grel:filter(row.record.cells[\"blue\"].value, v, toString(v) == \"true\").length() > 0",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level blue: true if any platform of the station is true"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "green",
+    "expression": "grel:filter(row.record.cells[\"green\"].value, v, toString(v) == \"true\").length() > 0",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level green: true if any platform of the station is true"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "brown",
+    "expression": "grel:filter(row.record.cells[\"brown\"].value, v, toString(v) == \"true\").length() > 0",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level brown: true if any platform of the station is true"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "purple",
+    "expression": "grel:filter(row.record.cells[\"purple\"].value, v, toString(v) == \"true\").length() > 0",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level purple: true if any platform of the station is true"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "yellow",
+    "expression": "grel:filter(row.record.cells[\"yellow\"].value, v, toString(v) == \"true\").length() > 0",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level yellow: true if any platform of the station is true"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "pink",
+    "expression": "grel:filter(row.record.cells[\"pink\"].value, v, toString(v) == \"true\").length() > 0",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level pink: true if any platform of the station is true"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "orange",
+    "expression": "grel:filter(row.record.cells[\"orange\"].value, v, toString(v) == \"true\").length() > 0",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level orange: true if any platform of the station is true"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "ADA",
+    "expression": "grel:filter(row.record.cells[\"ADA\"].value, v, toString(v) == \"true\").length() > 0",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level ADA: true if any platform of the station is true"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "lat",
+    "expression": "grel:sum(row.record.cells[\"lat\"].value) / row.record.cells[\"lat\"].value.length()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level lat: mean of the platform coordinates (only Roosevelt differs)"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "lon",
+    "expression": "grel:sum(row.record.cells[\"lon\"].value) / row.record.cells[\"lon\"].value.length()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Station-level lon: mean of the platform coordinates (only Roosevelt differs)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "STOP_ID",
+    "expression": "grel:row.record.cells[\"STOP_ID\"].value.length()",
+    "onError": "set-to-blank",
+    "newColumnName": "num_platform_stops",
+    "columnInsertIndex": 2,
+    "description": "Number of platform rows that were collapsed into this station"
+  },
+  {
+    "op": "core/row-removal",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "MAP_ID",
+          "columnName": "MAP_ID",
+          "expression": "isBlank(value)",
+          "omitBlank": false,
+          "omitError": false,
+          "invert": false,
+          "selectBlank": false,
+          "selectError": false,
+          "selection": [
+            {
+              "v": {
+                "v": true,
+                "l": "true"
+              }
+            }
+          ]
+        }
+      ],
+      "mode": "row-based"
+    },
+    "description": "Remove the extra platform rows, keeping one row per station"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "ADA",
+    "expression": "grel:filter([\"red\", \"blue\", \"green\", \"brown\", \"purple\", \"yellow\", \"pink\", \"orange\"], c, toString(cells[c].value) == \"true\").length()",
+    "onError": "set-to-blank",
+    "newColumnName": "num_lines",
+    "columnInsertIndex": 8,
+    "description": "Number of 'L' lines serving the station"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "num_lines",
+    "expression": "grel:join(forEach(filter([\"red\", \"blue\", \"green\", \"brown\", \"purple\", \"yellow\", \"pink\", \"orange\"], c, toString(cells[c].value) == \"true\"), c, c.toTitlecase()), \", \")",
+    "onError": "set-to-blank",
+    "newColumnName": "lines_served",
+    "columnInsertIndex": 9,
+    "description": "Lines serving the station, e.g. 'Red, Purple'"
+  },
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "lat",
+    "urlExpression": "grel:\"https://data.cityofchicago.org/resource/igwz-8jzy.json?$select=area_numbe,community&$where=\" + escape(\"intersects(the_geom,'POINT (\" + cells[\"lon\"].value + \" \" + cells[\"lat\"].value + \")')\", \"url\")",
+    "onError": "set-to-blank",
+    "newColumnName": "ca_json",
+    "columnInsertIndex": 21,
+    "delay": 300,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "user-agent",
+        "value": "OpenRefine 3.8 (IS477 CTA project)"
+      },
+      {
+        "name": "accept",
+        "value": "*/*"
+      }
+    ],
+    "description": "Look up the community area containing each point (City of Chicago API)"
+  },
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "lat",
+    "urlExpression": "grel:\"https://data.cityofchicago.org/resource/y6yq-dbs2.json?$select=pri_neigh&$where=\" + escape(\"intersects(the_geom,'POINT (\" + cells[\"lon\"].value + \" \" + cells[\"lat\"].value + \")')\", \"url\")",
+    "onError": "set-to-blank",
+    "newColumnName": "nb_json",
+    "columnInsertIndex": 22,
+    "delay": 300,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "user-agent",
+        "value": "OpenRefine 3.8 (IS477 CTA project)"
+      },
+      {
+        "name": "accept",
+        "value": "*/*"
+      }
+    ],
+    "description": "Look up the neighborhood containing each point (City of Chicago API)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "ca_json",
+    "expression": "grel:with(value.parseJson(), a, if(a.length() > 0, a[0][\"area_numbe\"], null))",
+    "onError": "set-to-blank",
+    "newColumnName": "community_area_num",
+    "columnInsertIndex": 23,
+    "description": "Community area number (blank if outside Chicago)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "ca_json",
+    "expression": "grel:with(value.parseJson(), a, if(a.length() > 0, a[0][\"community\"].toUppercase().replace(/\\s+/, \" \").trim().replace(/^OHARE$/, \"O'HARE\"), null))",
+    "onError": "set-to-blank",
+    "newColumnName": "community_area",
+    "columnInsertIndex": 24,
+    "description": "Community area name, uppercase, OHARE spelled O'HARE to match the Health Atlas"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "nb_json",
+    "expression": "grel:with(value.parseJson(), a, if(a.length() > 0, a[0][\"pri_neigh\"].toUppercase().replace(/\\s+/, \" \").trim(), null))",
+    "onError": "set-to-blank",
+    "newColumnName": "neighborhood",
+    "columnInsertIndex": 25,
+    "description": "Neighborhood name (98 neighborhoods), uppercase"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "community_area",
+    "expression": "grel:isNonBlank(value)",
+    "onError": "set-to-blank",
+    "newColumnName": "in_chicago",
+    "columnInsertIndex": 25,
+    "description": "True if the station is inside Chicago city limits"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "MAP_ID",
+    "newColumnName": "station_id",
+    "description": "Rename column MAP_ID to station_id"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "STATION_NAME",
+    "newColumnName": "station_name",
+    "description": "Rename column STATION_NAME to station_name"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "STATION_DESCRIPTIVE_NAME",
+    "newColumnName": "station_full_name",
+    "description": "Rename column STATION_DESCRIPTIVE_NAME to station_full_name"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "ADA",
+    "newColumnName": "ada_accessible",
+    "description": "Rename column ADA to ada_accessible"
+  },
+  {
+    "op": "core/column-reorder",
+    "columnNames": [
+      "station_id",
+      "station_name",
+      "station_full_name",
+      "lat",
+      "lon",
+      "community_area_num",
+      "community_area",
+      "neighborhood",
+      "in_chicago",
+      "ada_accessible",
+      "num_lines",
+      "lines_served",
+      "num_platform_stops",
+      "red",
+      "blue",
+      "green",
+      "brown",
+      "purple",
+      "yellow",
+      "pink",
+      "orange"
+    ],
+    "description": "Keep the cleaned columns in final order (drops STOP_ID, DIRECTION_ID, STOP_NAME, Location and the API response columns)"
+  }
+]
