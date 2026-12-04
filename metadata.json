@@ -111,7 +111,7 @@
             "@type": "dcat:Distribution",
             "title": "Chicago Grocery Stores (cleaned)",
             "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/grocery_stores_cleaned.csv",
-            "downloadURL": "https://data.cityofchicago.org/Community-Economic-Development/Number-of-Grocery-Stores-per-Neighborhood-Area/693r-hjdi,
+            "downloadURL": "https://data.cityofchicago.org/Community-Economic-Development/Number-of-Grocery-Stores-per-Neighborhood-Area/693r-hjdi",
             "mediaType": "text/csv",
             "format": "CSV"
         }
