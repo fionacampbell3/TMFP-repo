@@ -157,3 +157,43 @@
         }
     ]
 }
+
+{
+    "@type": "dcat:Dataset",
+    "identifier": "chicago_community_boundaries_area",
+    "title": "Chicago Community Area Boundaries",
+    "description": "Community area boundaries in Chicago"
+    "keyword": ["gis","boundaries","geo_layer","community area"],
+    "modified": "2026-11-12",
+    "accessLevel": "public",
+    "accrualPeriodicity": "irregular",
+    "publisher": {
+        "@type": "org:Organization",
+        "name": "Metopio",
+        "subOrganizationOf": {
+            "@type": "org:Organization",
+            "name": "City of Chicago"
+        }
+    },
+    "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "Panth Shah",
+        "hasEmail": "panth2@illinois.edu"
+     },
+    "landingPage": "https://data.cityofchicago.org/Facilities-Geographic-Boundaries/Boundaries-Community-Areas/igwz-8jzy/about_data",
+    "license": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
+    "rights": "The City may remove website content at any time and retains all intellectual property rights to its materials without granting any rights to users, noting any claimed protections directly on the relevant webpages",
+    "spatial": "Chicago, Illinois",
+    "temporal": "2013/2026",
+    "describedBy": "<LINK TO DATA DICTIONARY",
+    "distribution": [
+        {
+            "@type": "dcat:Distribution",
+            "title": "Chicago Community Area Boundaries (cleaned)",
+            "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_community_areas.geojson",
+            "downloadURL": "https://data.cityofchicago.org/Facilities-Geographic-Boundaries/Boundaries-Community-Areas/igwz-8jzy/about_data",
+            "mediaType": "text/csv",
+            "format": "CSV"
+        }
+    ]
+}
