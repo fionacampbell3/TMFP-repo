@@ -5,7 +5,7 @@
 | LAYER | Geographic layer | Text (String) | [Chicago Health](https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_health_cleaned.csv) |
 | NAME | Primary neighborhood name | Text (String) | [Chicago Health](https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_health_cleaned.csv) |
 | STORE\_COUNT | Number of grocery stores in the given neighborhood | Number (Int) | [Grocery Stores](https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/grocery_stores_cleaned.csv) |
-| NEIGH\_AREA | Area of neighborhood in square feet | Number (Double) | [Neighborhood Boundaries](https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/neighborhood_boundaries.csv) |
+| NEIGH\_AREA | Area of neighborhood in square feet | Number (Double) | [Neighborhood Boundaries]([https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/neighborhood_boundaries_cleaned.csv]) |
 | GEOID | A number representing a particular community area, serving as a backup key | Number (Int) | [Chicago Health](https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_health_cleaned.csv) |
 | POPULATION | Average population over the time period. | Number (Int) | [Chicago Health](https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_health_cleaned.csv) |
 | OVERALL\_HEALTH\_STATUS\_GOOD\_RATE | Percent of adults who reported that their overall health is good, very good, or excellent (% of adults, 2023-2024) | Number (Double) | [Chicago Health](https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_health_cleaned.csv) |
