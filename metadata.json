@@ -77,3 +77,43 @@
         }
     ]
 }
+
+{
+    "@type": "dcat:Dataset",
+    "identifier": "chicago_health_atlas",
+    "title": "Chicago Health Atlas – Community Area Health and Socioeconomic Indicators",
+    "description": "Health, socioeconomic, food access, and demographic indicators for Chicago's 77 community areas, exported from the Chicago Health Atlas.",
+    "keyword": ["public health", "food access", "poverty", "life expectancy", "Chicago"],
+    "modified": "2026-11-12",
+    "accessLevel": "public",
+    "accrualPeriodicity": "irregular",
+    "publisher": {
+        "@type": "org:Organization",
+        "name": "Metopio",
+        "subOrganizationOf": {
+            "@type": "org:Organization",
+            "name": "Chicago Department of Public Health"
+        }
+    },
+    "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "Fiona Campbell",
+        "hasEmail": "fcamp3@illinois.edu"
+    },
+    "landingPage": "https://data.cityofchicago.org/Community-Economic-Development/Number-of-Grocery-Stores-per-Neighborhood-Area/693r-hjdi",
+    "license": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
+    "rights": "The City may remove website content at any time and retains all intellectual property rights to its materials without granting any rights to users, noting any claimed protections directly on the relevant webpages",
+    "spatial": "Chicago, Illinois",
+    "temporal": "2013/2029",
+    "describedBy": "<LINK TO DATA DICTIONARY",
+    "distribution": [
+        {
+            "@type": "dcat:Distribution",
+            "title": "Chicago Grocery Stores (cleaned)",
+            "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/grocery_stores_cleaned.csv",
+            "downloadURL": "https://data.cityofchicago.org/Community-Economic-Development/Number-of-Grocery-Stores-per-Neighborhood-Area/693r-hjdi,
+            "mediaType": "text/csv",
+            "format": "CSV"
+        }
+    ]
+}
