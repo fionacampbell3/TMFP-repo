@@ -1,240 +1,263 @@
 {
-    "@type": "dcat:Dataset",
-    "identifier": "chicago_health_atlas",
-    "title": "Chicago Health Atlas – Community Area Health and Socioeconomic Indicators",
-    "description": "Health, socioeconomic, food access, and demographic indicators for Chicago's 77 community areas, exported from the Chicago Health Atlas.",
-    "keyword": ["public health", "food access", "poverty", "life expectancy", "Chicago"],
-    "modified": "2026-11-12",
-    "accessLevel": "public",
-    "accrualPeriodicity": "irregular",
-    "publisher": {
-        "@type": "org:Organization",
-        "name": "Metopio",
-        "subOrganizationOf": {
-            "@type": "org:Organization",
-            "name": "Chicago Department of Public Health"
-        }
-    },
-    "contactPoint": {
-        "@type": "vcard:Contact",
-        "fn": "Magdalena Trzupek",
-        "hasEmail": "mtrzu2@illinois.edu"
-    },
-    "landingPage": "https://chicagohealthatlas.org/",
-    "license": "https://chicagohealthatlas.org/manage/terms/",
-    "rights": "Chicago Health Atlas User Access Agreement (May 25, 2024): personal and internal use only; no redistribution without permission.",
-    "spatial": "Chicago, Illinois",
-    "temporal": "2019/2026",
-    "describedBy": "<LINK TO DATA DICTIONARY",
-    "distribution": [
+    "@context": "https://project-open-data.cio.gov/v1.1/schema/catalog.jsonld",
+    "@type": "dcat:Catalog",
+    "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
+    "describedBy": "https://project-open-data.cio.gov/v1.1/schema/catalog.json",
+    "dataset": [
         {
-            "@type": "dcat:Distribution",
-            "title": "Chicago Health Atlas (cleaned)",
-            "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_health_cleaned.csv",
-            "downloadURL": "https://chicagohealthatlas.org/download",
-            "mediaType": "text/csv",
-            "format": "CSV"
+            "@type": "dcat:Dataset",
+            "identifier": "chicago_health_atlas",
+            "title": "Chicago Health Atlas – Community Area Health and Socioeconomic Indicators",
+            "description": "Health, socioeconomic, food access, and demographic indicators for Chicago's 77 community areas, exported from the Chicago Health Atlas.",
+            "keyword": ["public health", "food access", "poverty", "life expectancy", "Chicago"],
+            "modified": "2026-11-12",
+            "accessLevel": "public",
+            "accrualPeriodicity": "irregular",
+            "publisher": {
+                "@type": "org:Organization",
+                "name": "Metopio",
+                "subOrganizationOf": {
+                    "@type": "org:Organization",
+                    "name": "Chicago Department of Public Health"
+                }
+            },
+            "contactPoint": {
+                "@type": "vcard:Contact",
+                "fn": "Magdalena Trzupek",
+                "hasEmail": "mailto:mtrzu2@illinois.edu"
+            },
+            "landingPage": "https://chicagohealthatlas.org/",
+            "license": "https://chicagohealthatlas.org/manage/terms/",
+            "rights": "Chicago Health Atlas User Access Agreement (May 25, 2024): personal and internal use only; no redistribution without permission.",
+            "spatial": "Chicago, Illinois",
+            "temporal": "2019/2026",
+            "describedBy": "<LINK TO DATA DICTIONARY>",
+            "distribution": [
+                {
+                    "@type": "dcat:Distribution",
+                    "title": "Chicago Health Atlas (cleaned)",
+                    "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_health_cleaned.csv",
+                    "downloadURL": "https://raw.githubusercontent.com/fionacampbell3/TMFP-repo/main/cleaned_data/chicago_health_cleaned.csv",
+                    "mediaType": "text/csv",
+                    "format": "CSV"
+                }
+            ]
+        },
+        {
+            "@type": "dcat:Dataset",
+            "identifier": "chicago_neighborhoods",
+            "title": "Chicago Neighborhood Boundaries",
+            "description": "Neighborhood boundaries in Chicago, as developed by the Office of Tourism.",
+            "keyword": ["neighborhoods", "city of chicago"],
+            "modified": "2026-11-12",
+            "accessLevel": "public",
+            "accrualPeriodicity": "irregular",
+            "publisher": {
+                "@type": "org:Organization",
+                "name": "City of Chicago"
+            },
+            "contactPoint": {
+                "@type": "vcard:Contact",
+                "fn": "Magdalena Trzupek",
+                "hasEmail": "mailto:mtrzu2@illinois.edu"
+            },
+            "landingPage": "https://catalog.data.gov/dataset/neighborhoods_2012b",
+            "license": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
+            "rights": "Use is subject to the City of Chicago Data Portal Terms of Use; no open license specified.",
+            "spatial": "Chicago, Illinois",
+            "temporal": "2012/2026",
+            "describedBy": "<LINK TO DATA DICTIONARY>",
+            "distribution": [
+                {
+                    "@type": "dcat:Distribution",
+                    "title": "Chicago Neighborhoods (cleaned)",
+                    "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/neighborhood_boundaries.csv",
+                    "downloadURL": "https://raw.githubusercontent.com/fionacampbell3/TMFP-repo/main/cleaned_data/neighborhood_boundaries.csv",
+                    "mediaType": "text/csv",
+                    "format": "CSV"
+                }
+            ]
+        },
+        {
+            "@type": "dcat:Dataset",
+            "identifier": "chicago_grocery_stores",
+            "title": "Chicago Grocery Stores by Neighborhood",
+            "description": "Contains a list of grocery stores which was used by the city to calculate the estimates of Chicagoans living in food deserts in 2013.",
+            "keyword": ["food deserts", "grocery store", "Chicago"],
+            "modified": "2026-11-12",
+            "accessLevel": "public",
+            "accrualPeriodicity": "irregular",
+            "publisher": {
+                "@type": "org:Organization",
+                "name": "City of Chicago"
+            },
+            "contactPoint": {
+                "@type": "vcard:Contact",
+                "fn": "Fiona Campbell",
+                "hasEmail": "mailto:fcamp3@illinois.edu"
+            },
+            "landingPage": "https://data.cityofchicago.org/Community-Economic-Development/Number-of-Grocery-Stores-per-Neighborhood-Area/693r-hjdi",
+            "license": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
+            "rights": "The City may remove website content at any time and retains all intellectual property rights to its materials without granting any rights to users, noting any claimed protections directly on the relevant webpages.",
+            "spatial": "Chicago, Illinois",
+            "temporal": "2013/2019",
+            "describedBy": "<LINK TO DATA DICTIONARY>",
+            "distribution": [
+                {
+                    "@type": "dcat:Distribution",
+                    "title": "Chicago Grocery Stores (cleaned)",
+                    "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/grocery_stores_cleaned.csv",
+                    "downloadURL": "https://raw.githubusercontent.com/fionacampbell3/TMFP-repo/main/cleaned_data/grocery_stores_cleaned.csv",
+                    "mediaType": "text/csv",
+                    "format": "CSV"
+                }
+            ]
+        },
+        {
+            "@type": "dcat:Dataset",
+            "identifier": "chicago_L_stops",
+            "title": "CTA – System Information – List of ‘L’ Stops",
+            "description": "This list of 'L' stops provides location and basic service availability information for each place on the CTA system where a train stops, along with formal station names and stop descriptions.",
+            "keyword": ["cta", "public transit", "rail", "stations", "sustainability"],
+            "modified": "2026-11-12",
+            "accessLevel": "public",
+            "accrualPeriodicity": "irregular",
+            "publisher": {
+                "@type": "org:Organization",
+                "name": "Chicago Transit Authority"
+            },
+            "contactPoint": {
+                "@type": "vcard:Contact",
+                "fn": "Panth Shah",
+                "hasEmail": "mailto:panth2@illinois.edu"
+            },
+            "landingPage": "https://data.cityofchicago.org/Transportation/CTA-System-Information-List-of-L-Stops/8pix-ypme",
+            "license": "https://www.transitchicago.com/terms/",
+            "rights": "The CTA retains copyright rights on graphic images and the content of this web site.",
+            "spatial": "Chicago, Illinois",
+            "temporal": "2011/2025",
+            "describedBy": "<LINK TO DATA DICTIONARY>",
+            "distribution": [
+                {
+                    "@type": "dcat:Distribution",
+                    "title": "CTA L Rail Stops (cleaned)",
+                    "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/cta_stations_cleaned.csv",
+                    "downloadURL": "https://raw.githubusercontent.com/fionacampbell3/TMFP-repo/main/cleaned_data/cta_stations_cleaned.csv",
+                    "mediaType": "text/csv",
+                    "format": "CSV"
+                }
+            ]
+        },
+        {
+            "@type": "dcat:Dataset",
+            "identifier": "chicago_community_boundaries_area",
+            "title": "Chicago Community Area Boundaries",
+            "description": "Community area boundaries in Chicago.",
+            "keyword": ["gis", "boundaries", "geo_layer", "community area"],
+            "modified": "2026-11-12",
+            "accessLevel": "public",
+            "accrualPeriodicity": "irregular",
+            "publisher": {
+                "@type": "org:Organization",
+                "name": "City of Chicago"
+            },
+            "contactPoint": {
+                "@type": "vcard:Contact",
+                "fn": "Panth Shah",
+                "hasEmail": "mailto:panth2@illinois.edu"
+            },
+            "landingPage": "https://data.cityofchicago.org/Facilities-Geographic-Boundaries/Boundaries-Community-Areas/igwz-8jzy/about_data",
+            "license": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
+            "rights": "The City may remove website content at any time and retains all intellectual property rights to its materials without granting any rights to users, noting any claimed protections directly on the relevant webpages.",
+            "spatial": "Chicago, Illinois",
+            "temporal": "2013/2026",
+            "describedBy": "<LINK TO DATA DICTIONARY>",
+            "distribution": [
+                {
+                    "@type": "dcat:Distribution",
+                    "title": "Chicago Community Area Boundaries (cleaned)",
+                    "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_community_areas.geojson",
+                    "downloadURL": "https://raw.githubusercontent.com/fionacampbell3/TMFP-repo/main/cleaned_data/chicago_community_areas.geojson",
+                    "mediaType": "application/geo+json",
+                    "format": "GeoJSON"
+                }
+            ]
+        },
+        {
+            "@type": "dcat:Dataset",
+            "identifier": "chicago_L_lines",
+            "title": "CTA – 'L' (Rail) Lines",
+            "description": "Lines representing approximately where the CTA rail lines are.",
+            "keyword": ["cta", "public transit", "rail", "stations", "sustainability"],
+            "modified": "2026-11-12",
+            "accessLevel": "public",
+            "accrualPeriodicity": "irregular",
+            "publisher": {
+                "@type": "org:Organization",
+                "name": "Chicago Transit Authority"
+            },
+            "contactPoint": {
+                "@type": "vcard:Contact",
+                "fn": "Panth Shah",
+                "hasEmail": "mailto:panth2@illinois.edu"
+            },
+            "landingPage": "https://data.cityofchicago.org/Transportation/CTA-L-Rail-Lines/xbyr-jnvx",
+            "license": "https://www.transitchicago.com/terms/",
+            "rights": "The CTA retains copyright rights on graphic images and the content of this web site.",
+            "spatial": "Chicago, Illinois",
+            "temporal": "2022/2022",
+            "describedBy": "<LINK TO DATA DICTIONARY>",
+            "distribution": [
+                {
+                    "@type": "dcat:Distribution",
+                    "title": "CTA L Rail Lines (cleaned)",
+                    "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/cta_raillines_cleaned.csv",
+                    "downloadURL": "https://raw.githubusercontent.com/fionacampbell3/TMFP-repo/main/cleaned_data/cta_raillines_cleaned.csv",
+                    "mediaType": "text/csv",
+                    "format": "CSV"
+                }
+            ]
+        },
+        {
+            "@type": "dcat:Dataset",
+            "identifier": "chicago_food_deserts",
+            "title": "Chicago Food Deserts, Health, and Transit Access by Community Area",
+            "description": "Integrated dataset combining grocery store counts, neighborhood area, Chicago Health Atlas health and socioeconomic indicators, and CTA 'L' rail access for all 77 Chicago community areas.",
+            "keyword": ["cta", "public transit", "grocery store", "accessibility", "food deserts", "health", "neighborhoods"],
+            "modified": "2026-12-04",
+            "accessLevel": "public",
+            "accrualPeriodicity": "irregular",
+            "publisher": {
+                "@type": "org:Organization",
+                "name": "Magdalena Trzupek, Fiona Campbell, Tina Huang, Panth Shah"
+            },
+            "contactPoint": {
+                "@type": "vcard:Contact",
+                "fn": "Tina Huang",
+                "hasEmail": "mailto:thuan6@illinois.edu"
+            },
+            "license": "https://github.com/fionacampbell3/TMFP-repo/blob/main/LICENSE",
+            "spatial": "Chicago, Illinois",
+            "temporal": "2012/2026",
+            "describedBy": "<LINK TO DATA DICTIONARY>",
+            "references": [
+                "https://chicagohealthatlas.org/",
+                "https://catalog.data.gov/dataset/neighborhoods_2012b",
+                "https://data.cityofchicago.org/Community-Economic-Development/Number-of-Grocery-Stores-per-Neighborhood-Area/693r-hjdi",
+                "https://data.cityofchicago.org/Transportation/CTA-System-Information-List-of-L-Stops/8pix-ypme",
+                "https://data.cityofchicago.org/Transportation/CTA-L-Rail-Lines/xbyr-jnvx",
+                "https://data.cityofchicago.org/Facilities-Geographic-Boundaries/Boundaries-Community-Areas/igwz-8jzy"
+            ],
+            "distribution": [
+                {
+                    "@type": "dcat:Distribution",
+                    "title": "Chicago Food Deserts with CTA (merged)",
+                    "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/food_deserts_with_cta.csv",
+                    "downloadURL": "https://raw.githubusercontent.com/fionacampbell3/TMFP-repo/main/merged_data/food_deserts_with_cta.csv",
+                    "mediaType": "text/csv",
+                    "format": "CSV"
+                }
+            ]
         }
     ]
 }
-
-{
-    "@type": "dcat:Dataset",
-    "identifier": "chicago_neighborhoods",
-    "title": "Chicago Neighborhood Boundaries",
-    "description": "Neighborhood boundaries in Chicago, as developed by the Office of Tourism",
-    "keyword": ["neighborhoods", "city of chicago"]
-    "modified": "2026-11-12",
-    "accessLevel": "public",
-    "accrualPeriodicity": "irregular",
-    "publisher": {
-        "@type": "org:Organization",
-        "name": "Metopio",
-        "subOrganizationOf": {
-            "@type": "org:Organization",
-            "name": "City of Chicago"
-        }
-    },
-    "contactPoint": {
-        "@type": "vcard:Contact",
-        "fn": "Magdalena Trzupek",
-        "hasEmail": "mtrzu2@illinois.edu"
-    },
-    "landingPage": "https://catalog.data.gov/dataset/neighborhoods_2012b",
-    "license": "https://data.gov/contact/",
-    "rights": "Federal datasets are generally U.S. Government Works and can be used without restriction in the United States.",
-    "spatial": "Chicago, Illinois",
-    "temporal": "2012/2026",
-    "describedBy": "<LINK TO DATA DICTIONARY",
-    "distribution": [
-        {
-            "@type": "dcat:Distribution",
-            "title": "Chicago Neighborhoods (cleaned)",
-            "accessURL": "‌https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/neighborhood_boundaries.csv",
-            "downloadURL": "https://data.cityofchicago.org/api/v3/views/y6yq-dbs2/query.geojson?accessType=DOWNLOAD",
-            "mediaType": "text/csv",
-            "format": "CSV"
-        }
-    ]
-}
-
-{
-    "@type": "dcat:Dataset",
-    "identifier": "chicago_grocery_stores",
-    "title": "Chicago Grocery Stores by Neighborhood",
-    "description": "Contains a list of grocery stores which was used by the city to calculate the estimates of Chicagoans living in food deserts in 2013",
-    "keyword": ["food deserts", "grocery store", "Chicago"],
-    "modified": "2026-11-12",
-    "accessLevel": "public",
-    "accrualPeriodicity": "irregular",
-    "publisher": {
-        "@type": "org:Organization",
-        "name": "Metopio",
-        "subOrganizationOf": {
-            "@type": "org:Organization",
-            "name": "Chicago Data Portal"
-        }
-    },
-    "contactPoint": {
-        "@type": "vcard:Contact",
-        "fn": "Fiona Campbell",
-        "hasEmail": "fcamp3@illinois.edu"
-    },
-    "landingPage": "https://data.cityofchicago.org/Community-Economic-Development/Number-of-Grocery-Stores-per-Neighborhood-Area/693r-hjdi",
-    "license": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
-    "rights": "The City may remove website content at any time and retains all intellectual property rights to its materials without granting any rights to users, noting any claimed protections directly on the relevant webpages",
-    "spatial": "Chicago, Illinois",
-    "temporal": "2013/2019",
-    "describedBy": "<LINK TO DATA DICTIONARY",
-    "distribution": [
-        {
-            "@type": "dcat:Distribution",
-            "title": "Chicago Grocery Stores (cleaned)",
-            "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/grocery_stores_cleaned.csv",
-            "downloadURL": "https://data.cityofchicago.org/Community-Economic-Development/Number-of-Grocery-Stores-per-Neighborhood-Area/693r-hjdi",
-            "mediaType": "text/csv",
-            "format": "CSV"
-        }
-    ]
-}
-
-{
-    "@type": "dcat:Dataset",
-    "identifier": "chicago_L_stops",
-    "title": "CTA – System Information – List of ‘L’ Stops",
-    "description": "This list of &#39;L&#39; stops provides location and basic service availability information for each place on the CTA system where a train stops, along with formal station names and stop descriptions."
-    "keyword": ["cta","public transit","rail","stations","sustainability"],
-    "modified": "2026-11-12",
-    "accessLevel": "public",
-    "accrualPeriodicity": "irregular",
-    "publisher": {
-        "@type": "org:Organization",
-        "name": "Metopio",
-        "subOrganizationOf": {
-            "@type": "org:Organization",
-            "name": "Chicago Transit Authority"
-        }
-    },
-    "contactPoint": {
-        "@type": "vcard:Contact",
-        "fn": "Panth Shah",
-        "hasEmail": "panth2@illinois.edu"
-     },
-    "landingPage": "https://www.transitchicago.com/data/",
-    "license": "https://www.transitchicago.com/terms/",
-    "rights": "The CTA retains copyright rights on graphic images and the content of this web site",
-    "spatial": "Chicago, Illinois",
-    "temporal": "2011/2025",
-    "describedBy": "<LINK TO DATA DICTIONARY",
-    "distribution": [
-        {
-            "@type": "dcat:Distribution",
-            "title": "CTA L Rail Stops (cleaned)",
-            "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/cta_stations_cleaned.csv",
-            "downloadURL": "https://data.cityofchicago.org/Transportation/CTA-System-Information-List-of-L-Stops/8pix-ypme/data_preview",
-            "mediaType": "text/csv",
-            "format": "CSV"
-        }
-    ]
-}
-
-{
-    "@type": "dcat:Dataset",
-    "identifier": "chicago_community_boundaries_area",
-    "title": "Chicago Community Area Boundaries",
-    "description": "Community area boundaries in Chicago"
-    "keyword": ["gis","boundaries","geo_layer","community area"],
-    "modified": "2026-11-12",
-    "accessLevel": "public",
-    "accrualPeriodicity": "irregular",
-    "publisher": {
-        "@type": "org:Organization",
-        "name": "Metopio",
-        "subOrganizationOf": {
-            "@type": "org:Organization",
-            "name": "City of Chicago"
-        }
-    },
-    "contactPoint": {
-        "@type": "vcard:Contact",
-        "fn": "Panth Shah",
-        "hasEmail": "panth2@illinois.edu"
-     },
-    "landingPage": "https://data.cityofchicago.org/Facilities-Geographic-Boundaries/Boundaries-Community-Areas/igwz-8jzy/about_data",
-    "license": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
-    "rights": "The City may remove website content at any time and retains all intellectual property rights to its materials without granting any rights to users, noting any claimed protections directly on the relevant webpages",
-    "spatial": "Chicago, Illinois",
-    "temporal": "2013/2026",
-    "describedBy": "<LINK TO DATA DICTIONARY",
-    "distribution": [
-        {
-            "@type": "dcat:Distribution",
-            "title": "Chicago Community Area Boundaries (cleaned)",
-            "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_community_areas.geojson",
-            "downloadURL": "https://data.cityofchicago.org/Facilities-Geographic-Boundaries/Boundaries-Community-Areas/igwz-8jzy/about_data",
-            "mediaType": "text/geojson",
-            "format": "GEOJSON"
-        }
-    ]
-}
-
-{
-    "@type": "dcat:Dataset",
-    "identifier": "chicago_L_lines",
-    "title": "CTA – System Information – List of ‘L’ Rails",
-    "description": "Lines representing approximately where the CTA rail lines are"
-    "keyword": ["cta","public transit","rail","stations","sustainability"],
-    "modified": "2026-11-12",
-    "accessLevel": "public",
-    "accrualPeriodicity": "irregular",
-    "publisher": {
-        "@type": "org:Organization",
-        "name": "Metopio",
-        "subOrganizationOf": {
-            "@type": "org:Organization",
-            "name": "Chicago Transit Authority"
-        }
-    },
-    "contactPoint": {
-        "@type": "vcard:Contact",
-        "fn": "Panth Shah",
-        "hasEmail": "panth2@illinois.edu"
-     },
-    "landingPage": "https://www.transitchicago.com/data/",
-    "license": "https://www.transitchicago.com/terms/",
-    "rights": "The CTA retains copyright rights on graphic images and the content of this web site",
-    "spatial": "Chicago, Illinois",
-    "temporal": "2024/2024",
-    "describedBy": "<LINK TO DATA DICTIONARY",
-    "distribution": [
-        {
-            "@type": "dcat:Distribution",
-            "title": "CTA L Rail Lines (cleaned)",
-            "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/cta_raillines_cleaned.csv",
-            "downloadURL": "https://data.cityofchicago.org/Transportation/CTA-L-Rail-Lines/xbyr-jnvx/about_data",
-            "mediaType": "text/csv",
-            "format": "CSV"
-        }
-    ]
-}
-
