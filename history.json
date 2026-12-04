@@ -1,0 +1,59 @@
+[
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Name",
+    "expression": "grel:cell.cross(\"complete grocery dataset csv\", \"COMMUNITY AREA NAME\")[0].cells[\"NEIGH_AREA\"].value",
+    "onError": "set-to-blank",
+    "newColumnName": "NEIGH_AREA",
+    "columnInsertIndex": 2,
+    "description": "Create column NEIGH_AREA at index 2 based on column Name using expression grel:cell.cross(\"complete grocery dataset csv\", \"COMMUNITY AREA NAME\")[0].cells[\"NEIGH_AREA\"].value"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Name",
+    "expression": "grel:cell.cross(\"complete grocery dataset csv\", \"COMMUNITY AREA NAME\")[0].cells[\"STORE COUNT\"].value",
+    "onError": "set-to-blank",
+    "newColumnName": "STORE_COUNT",
+    "columnInsertIndex": 2,
+    "description": "Create column STORE_COUNT at index 2 based on column Name using expression grel:cell.cross(\"complete grocery dataset csv\", \"COMMUNITY AREA NAME\")[0].cells[\"STORE COUNT\"].value"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Population",
+    "newColumnName": "POPULATION",
+    "description": "Rename column Population to POPULATION"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Name",
+    "newColumnName": "NAME",
+    "description": "Rename column Name to NAME"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Layer",
+    "newColumnName": "LAYER",
+    "description": "Rename column Layer to LAYER"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "STORE_COUNT",
+    "expression": "value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column STORE_COUNT using expression value.toNumber()"
+  }
+]
