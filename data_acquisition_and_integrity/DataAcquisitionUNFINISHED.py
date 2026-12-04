@@ -41,8 +41,8 @@ payload = {"layer":"neighborhood",
 r = requests.post(url, json=payload)
 r.raise_for_status()
 
-with open("chicago_health_atlas.csv", "wb") as f:
+with open("chicago_health.csv", "wb") as f:
     f.write(r.content)
     
-print("Downloaded chicago_health_atlas.csv")
+print("Downloaded chicago_health.csv")
 print("Data acquisition finished.")
