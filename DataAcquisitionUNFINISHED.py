@@ -1,10 +1,6 @@
 import requests
 from pathlib import Path
 
-#New folder for raw data
-output_folder = Path("raw_data")
-output_folder.mkdir(exist_ok=True)
-
 urls = {
     "neighborhood_boundaries.csv":"https://data.cityofchicago.org/api/v3/views/y6yq-dbs2/export.csv?accessType=DOWNLOAD",
     "Grocery_Stores.csv":"https://data.cityofchicago.org/resource/53t8-wyrc.csv",
