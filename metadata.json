@@ -139,6 +139,7 @@
         "@type": "vcard:Contact",
         "fn": "Panth Shah",
         "hasEmail": "panth2@illinois.edu"
+     },
     "landingPage": "https://www.transitchicago.com/data/",
     "license": "https://www.transitchicago.com/terms/",
     "rights": "The CTA retains copyright rights on graphic images and the content of this web site",
