@@ -80,10 +80,10 @@
 
 {
     "@type": "dcat:Dataset",
-    "identifier": "chicago_health_atlas",
-    "title": "Chicago Health Atlas – Community Area Health and Socioeconomic Indicators",
-    "description": "Health, socioeconomic, food access, and demographic indicators for Chicago's 77 community areas, exported from the Chicago Health Atlas.",
-    "keyword": ["public health", "food access", "poverty", "life expectancy", "Chicago"],
+    "identifier": "chicago_grocery_stores",
+    "title": "Chicago Grocery Stores by Neighborhood",
+    "description": "Contains a list of grocery stores which was used by the city to calculate the estimates of Chicagoans living in food deserts in 2013",
+    "keyword": ["food deserts", "grocery store", "Chicago"],
     "modified": "2026-11-12",
     "accessLevel": "public",
     "accrualPeriodicity": "irregular",
@@ -92,7 +92,7 @@
         "name": "Metopio",
         "subOrganizationOf": {
             "@type": "org:Organization",
-            "name": "Chicago Department of Public Health"
+            "name": "Chicago Data Portal"
         }
     },
     "contactPoint": {
