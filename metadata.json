@@ -104,7 +104,7 @@
     "license": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
     "rights": "The City may remove website content at any time and retains all intellectual property rights to its materials without granting any rights to users, noting any claimed protections directly on the relevant webpages",
     "spatial": "Chicago, Illinois",
-    "temporal": "2013/2029",
+    "temporal": "2013/2019",
     "describedBy": "<LINK TO DATA DICTIONARY",
     "distribution": [
         {
@@ -112,6 +112,45 @@
             "title": "Chicago Grocery Stores (cleaned)",
             "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/grocery_stores_cleaned.csv",
             "downloadURL": "https://data.cityofchicago.org/Community-Economic-Development/Number-of-Grocery-Stores-per-Neighborhood-Area/693r-hjdi",
+            "mediaType": "text/csv",
+            "format": "CSV"
+        }
+    ]
+}
+
+{
+    "@type": "dcat:Dataset",
+    "identifier": "chicago_L_stops",
+    "title": "CTA – System Information – List of ‘L’ Stops",
+    "description": "This list of &#39;L&#39; stops provides location and basic service availability information for each place on the CTA system where a train stops, along with formal station names and stop descriptions."
+    "keyword": ["cta","public transit","rail","stations","sustainability"],
+    "modified": "2026-11-12",
+    "accessLevel": "public",
+    "accrualPeriodicity": "irregular",
+    "publisher": {
+        "@type": "org:Organization",
+        "name": "Metopio",
+        "subOrganizationOf": {
+            "@type": "org:Organization",
+            "name": "Chicago Transit Authority"
+        }
+    },
+    "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "Panth Shah",
+        "hasEmail": "panth2@illinois.edu"
+    "landingPage": "https://www.transitchicago.com/data/",
+    "license": "https://www.transitchicago.com/terms/",
+    "rights": "The CTA retains copyright rights on graphic images and the content of this web site",
+    "spatial": "Chicago, Illinois",
+    "temporal": "2011/2025",
+    "describedBy": "<LINK TO DATA DICTIONARY",
+    "distribution": [
+        {
+            "@type": "dcat:Distribution",
+            "title": "Chicago Grocery Stores (cleaned)",
+            "accessURL": "INSERT",
+            "downloadURL": "https://data.cityofchicago.org/Transportation/CTA-System-Information-List-of-L-Stops/8pix-ypme/data_preview",
             "mediaType": "text/csv",
             "format": "CSV"
         }
