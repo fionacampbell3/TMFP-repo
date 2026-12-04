@@ -149,7 +149,7 @@
     "distribution": [
         {
             "@type": "dcat:Distribution",
-            "title": "Chicago Grocery Stores (cleaned)",
+            "title": "CTA L Rail Stops (cleaned)",
             "accessURL": "INSERT",
             "downloadURL": "https://data.cityofchicago.org/Transportation/CTA-System-Information-List-of-L-Stops/8pix-ypme/data_preview",
             "mediaType": "text/csv",
@@ -192,8 +192,49 @@
             "title": "Chicago Community Area Boundaries (cleaned)",
             "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_community_areas.geojson",
             "downloadURL": "https://data.cityofchicago.org/Facilities-Geographic-Boundaries/Boundaries-Community-Areas/igwz-8jzy/about_data",
+            "mediaType": "text/geojson",
+            "format": "GEOJSON"
+        }
+    ]
+}
+
+{
+    "@type": "dcat:Dataset",
+    "identifier": "chicago_L_lines",
+    "title": "CTA – System Information – List of ‘L’ Rails",
+    "description": "Lines representing approximately where the CTA rail lines are"
+    "keyword": ["cta","public transit","rail","stations","sustainability"],
+    "modified": "2026-11-12",
+    "accessLevel": "public",
+    "accrualPeriodicity": "irregular",
+    "publisher": {
+        "@type": "org:Organization",
+        "name": "Metopio",
+        "subOrganizationOf": {
+            "@type": "org:Organization",
+            "name": "Chicago Transit Authority"
+        }
+    },
+    "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "Panth Shah",
+        "hasEmail": "panth2@illinois.edu"
+     },
+    "landingPage": "https://www.transitchicago.com/data/",
+    "license": "https://www.transitchicago.com/terms/",
+    "rights": "The CTA retains copyright rights on graphic images and the content of this web site",
+    "spatial": "Chicago, Illinois",
+    "temporal": "2024/2024",
+    "describedBy": "<LINK TO DATA DICTIONARY",
+    "distribution": [
+        {
+            "@type": "dcat:Distribution",
+            "title": "CTA L Rail Lines (cleaned)",
+            "accessURL": "INSERT",
+            "downloadURL": "https://data.cityofchicago.org/Transportation/CTA-L-Rail-Lines/xbyr-jnvx/about_data",
             "mediaType": "text/csv",
             "format": "CSV"
         }
     ]
 }
+
