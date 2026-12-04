@@ -1,5 +1,5 @@
 # TMFP-repo
-Milestone 4: Final Project Submission
+# Milestone 4: Final Project Submission
 
 Title:
 
@@ -21,9 +21,23 @@ Challenges:
 
 Reproducing:
 
-Licensing: 
+Licenses:
 
 References:
 
 
+
+## **ARTIFACT GROUPS**
+
+Data Collection and Acquisition:
+
+Storage and Organization:
+
+Data Integration Merging:
+
+Data Analysis and Visualization:
+
+Workflow Automation and Provenance:
+
+Metadata and Data Documentation:
 
