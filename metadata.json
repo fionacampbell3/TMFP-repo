@@ -1,0 +1,39 @@
+{
+    "@type": "dcat:Dataset",
+    "identifier": "chicago_health_atlas",
+    "title": "Chicago Health Atlas – Community Area Health and Socioeconomic Indicators",
+    "description": "Health, socioeconomic, food access, and demographic indicators for Chicago's 77 community areas, exported from the Chicago Health Atlas.",
+    "keyword": ["public health", "food access", "poverty", "life expectancy", "Chicago"],
+    "modified": "2026-11-12",
+    "accessLevel": "public",
+    "accrualPeriodicity": "irregular",
+    "publisher": {
+        "@type": "org:Organization",
+        "name": "Metopio",
+        "subOrganizationOf": {
+            "@type": "org:Organization",
+            "name": "Chicago Department of Public Health"
+        }
+    },
+    "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "Magdalena Trzupek",
+        "hasEmail": "mtrzu2@illinois.edu"
+    },
+    "landingPage": "https://chicagohealthatlas.org/",
+    "license": "https://chicagohealthatlas.org/manage/terms/",
+    "rights": "Chicago Health Atlas User Access Agreement (May 25, 2024): personal and internal use only; no redistribution without permission.",
+    "spatial": "Chicago, Illinois",
+    "temporal": "2019/2026",
+    "describedBy": "<LINK TO DATA DICTIONARY",
+    "distribution": [
+        {
+            "@type": "dcat:Distribution",
+            "title": "Chicago Health Atlas (cleaned)",
+            "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_health_cleaned.csv",
+            "downloadURL": "https://raw.githubusercontent.com/fionacampbell3/TMFP-repo/main/cleaned_data/chicago_health_cleaned.csv",
+            "mediaType": "text/csv",
+            "format": "CSV"
+        }
+    ]
+}
