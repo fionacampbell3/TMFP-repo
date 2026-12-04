@@ -31,7 +31,47 @@
             "@type": "dcat:Distribution",
             "title": "Chicago Health Atlas (cleaned)",
             "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_health_cleaned.csv",
-            "downloadURL": "https://raw.githubusercontent.com/fionacampbell3/TMFP-repo/main/cleaned_data/chicago_health_cleaned.csv",
+            "downloadURL": "https://chicagohealthatlas.org/download",
+            "mediaType": "text/csv",
+            "format": "CSV"
+        }
+    ]
+}
+
+{
+    "@type": "dcat:Dataset",
+    "identifier": "chicago_neighborhoods",
+    "title": "Chicago Neighborhood Boundaries",
+    "description": "Neighborhood boundaries in Chicago, as developed by the Office of Tourism",
+    "keyword": ["neighborhoods", "city of chicago"]
+    "modified": "2026-11-12",
+    "accessLevel": "public",
+    "accrualPeriodicity": "irregular",
+    "publisher": {
+        "@type": "org:Organization",
+        "name": "Metopio",
+        "subOrganizationOf": {
+            "@type": "org:Organization",
+            "name": "City of Chicago"
+        }
+    },
+    "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "Magdalena Trzupek",
+        "hasEmail": "mtrzu2@illinois.edu"
+    },
+    "landingPage": "https://catalog.data.gov/dataset/neighborhoods_2012b",
+    "license": "https://data.gov/contact/",
+    "rights": "Federal datasets are generally U.S. Government Works and can be used without restriction in the United States.",
+    "spatial": "Chicago, Illinois",
+    "temporal": "2012/2026",
+    "describedBy": "<LINK TO DATA DICTIONARY",
+    "distribution": [
+        {
+            "@type": "dcat:Distribution",
+            "title": "Chicago Neighborhoods (cleaned)",
+            "accessURL": "‌https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/neighborhood_boundaries.csv",
+            "downloadURL": "https://data.cityofchicago.org/api/v3/views/y6yq-dbs2/query.geojson?accessType=DOWNLOAD",
             "mediaType": "text/csv",
             "format": "CSV"
         }
