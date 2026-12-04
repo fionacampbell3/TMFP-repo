@@ -1,0 +1,99 @@
+neighborhood,cta_station_count,cta_ada_station_count,cta_24hr_station_count,cta_lines_served,cta_lines_count,cta_station_names,rail_segment_count,rail_miles_approx,rail_has_subway,has_cta_rail_station,rail_passes_no_station
+ALBANY PARK,3,3,0,Brown,1,Francisco (Brown Line); Kedzie (Brown Line); Kimball (Brown Line),2,0.71,False,True,False
+ANDERSONVILLE,0,0,0,,0,,0,0.0,False,False,False
+ARCHER HEIGHTS,0,0,0,,0,,0,0.0,False,False,False
+ARMOUR SQUARE,1,1,1,Red,1,Sox-35th (Red Line),1,1.52,False,True,False
+ASHBURN,0,0,0,,0,,0,0.0,False,False,False
+AUBURN GRESHAM,0,0,0,,0,,0,0.0,False,False,False
+AUSTIN,5,3,1,"Blue, Green",2,Austin (Green Line); Central (Green Line); Cicero (Blue Line); Cicero (Green Line); Laramie (Green Line),3,1.52,False,True,False
+AVALON PARK,0,0,0,,0,,0,0.0,False,False,False
+AVONDALE,1,0,1,Blue,1,Belmont (Blue Line),2,1.43,True,True,False
+BELMONT CRAGIN,0,0,0,,0,,0,0.0,False,False,False
+BEVERLY,0,0,0,,0,,0,0.0,False,False,False
+BOYSTOWN,0,0,0,,0,,0,0.0,False,False,False
+BRIDGEPORT,1,1,0,Orange,1,Halsted (Orange Line),1,1.03,False,True,False
+BRIGHTON PARK,1,1,0,Orange,1,Kedzie (Orange Line),0,0.0,False,True,False
+BUCKTOWN,1,1,1,Blue,1,Western (Blue Line - O'Hare Branch),0,0.0,False,True,False
+BURNSIDE,0,0,0,,0,,0,0.0,False,False,False
+CALUMET HEIGHTS,0,0,0,,0,,0,0.0,False,False,False
+CHATHAM,2,2,2,Red,1,79th (Red Line); 87th (Red Line),1,1.04,False,True,False
+CHICAGO LAWN,0,0,0,,0,,0,0.0,False,False,False
+CHINATOWN,1,1,1,Red,1,Cermak-Chinatown (Red Line),1,1.47,False,True,False
+CLEARING,0,0,0,,0,,0,0.0,False,False,False
+DOUGLAS,1,1,0,Green,1,35th-Bronzeville-IIT (Green Line),2,2.37,False,True,False
+DUNNING,0,0,0,,0,,0,0.0,False,False,False
+EAST SIDE,0,0,0,,0,,0,0.0,False,False,False
+EAST VILLAGE,0,0,0,,0,,0,0.0,False,False,False
+EDGEWATER,4,3,4,Red,1,Berwyn (Red Line); Bryn Mawr (Red Line); Granville (Red Line); Thorndale (Red Line),5,1.93,False,True,False
+EDISON PARK,0,0,0,,0,,0,0.0,False,False,False
+ENGLEWOOD,3,3,1,"Red, Green",2,63rd (Red Line); Ashland/63rd (Green Line); Halsted (Green Line),3,3.86,False,True,False
+FULLER PARK,2,2,2,Red,1,47th (Red Line); Garfield (Red Line),2,2.48,False,True,False
+GAGE PARK,1,1,0,Orange,1,Western (Orange Line),1,1.05,False,True,False
+GALEWOOD,0,0,0,,0,,0,0.0,False,False,False
+GARFIELD PARK,6,5,2,"Blue, Green",2,California (Green Line); Conservatory (Green Line); Kedzie (Green Line); Kedzie-Homan (Blue Line); Pulaski (Blue Line); Pulaski (Green Line),7,5.47,False,True,False
+GARFIELD RIDGE,1,1,0,Orange,1,Midway (Orange Line),1,1.31,False,True,False
+GOLD COAST,1,1,1,Red,1,Clark/Division (Red Line),0,0.0,False,True,False
+GRAND BOULEVARD,4,4,0,Green,1,43rd (Green Line); 47th (Green Line); 51st (Green Line); Indiana (Green Line),3,1.47,False,True,False
+GRAND CROSSING,1,1,1,Red,1,69th (Red Line),2,2.16,False,True,False
+GRANT PARK,0,0,0,,0,,0,0.0,False,False,False
+GREEKTOWN,0,0,0,,0,,0,0.0,False,False,False
+HEGEWISCH,0,0,0,,0,,0,0.0,False,False,False
+HERMOSA,0,0,0,,0,,0,0.0,False,False,False
+HUMBOLDT PARK,0,0,0,,0,,0,0.0,False,False,False
+HYDE PARK,0,0,0,,0,,0,0.0,False,False,False
+IRVING PARK,3,1,3,Blue,1,Addison (Blue Line); Irving Park (Blue Line); Montrose (Blue Line),2,1.6,False,True,False
+JACKSON PARK,0,0,0,,0,,0,0.0,False,False,False
+JEFFERSON PARK,1,1,1,Blue,1,Jefferson Park (Blue Line),1,2.73,False,True,False
+KENWOOD,0,0,0,,0,,0,0.0,False,False,False
+LAKE VIEW,6,6,2,"Red, Brown, Purple",3,"Addison (Red Line); Belmont (Red, Brown & Purple lines); Diversey (Brown & Purple lines); Paulina (Brown Line); Southport (Brown Line); Wellington (Brown & Purple lines)",7,2.48,False,True,False
+LINCOLN PARK,1,1,0,"Brown, Purple",2,Armitage (Brown & Purple lines),4,1.88,True,True,False
+LINCOLN SQUARE,4,4,0,Brown,1,Damen (Brown Line); Montrose (Brown Line); Rockwell (Brown Line); Western (Brown Line),4,1.64,False,True,False
+"LITTLE ITALY, UIC",1,1,0,Pink,1,Polk (Pink Line),1,0.94,False,True,False
+LITTLE VILLAGE,1,1,0,Pink,1,California (Pink Line),2,1.04,False,True,False
+LOGAN SQUARE,2,1,2,Blue,1,California (Blue Line); Logan Square (Blue Line),2,1.44,True,True,False
+LOOP,16,8,9,"Red, Blue, Green, Brown, Purple, Pink, Orange",7,"Adams/Wabash (Brown, Green, Orange, Pink & Purple lines); Clark/Lake (Blue, Brown, Green, Orange, Purple & Pink lines); Harold Washington Library-State/Van Buren (Brown, Orange, Purple & Pink lines); Harrison (Red Line); Jackson (Blue Line); Jackson (Red Line); LaSalle (Blue Line); LaSalle/Van Buren (Brown, Orange, Purple & Pink lines); Lake (Red Line); Monroe (Blue Line); Monroe (Red Line); Quincy/Wells (Brown, Orange, Purple & Pink lines); State/Lake (Brown, Green, Orange, Pink & Purple lines); Washington (Blue Line); Washington/Wabash (Brown, Green, Orange, Purple & Pink lines); Washington/Wells (Brown, Orange, Purple & Pink lines)",21,5.65,True,True,False
+LOWER WEST SIDE,4,4,0,"Pink, Orange",2,18th (Pink Line); Ashland (Orange Line); Damen (Pink Line); Western (Pink Line),2,1.04,False,True,False
+MAGNIFICENT MILE,0,0,0,,0,,0,0.0,False,False,False
+MCKINLEY PARK,1,1,0,Orange,1,35th/Archer (Orange Line),1,1.04,False,True,False
+MILLENIUM PARK,0,0,0,,0,,0,0.0,False,False,False
+MONTCLARE,0,0,0,,0,,0,0.0,False,False,False
+MORGAN PARK,0,0,0,,0,,0,0.0,False,False,False
+MOUNT GREENWOOD,0,0,0,,0,,0,0.0,False,False,False
+MUSEUM CAMPUS,0,0,0,,0,,0,0.0,False,False,False
+NEAR SOUTH SIDE,2,2,1,"Red, Green, Orange",3,"Cermak-McCormick Place (Green Line); Roosevelt (Red, Orange & Green lines)",3,2.04,True,True,False
+NEW CITY,0,0,0,,0,,1,2.1,False,False,True
+NORTH CENTER,2,2,0,Brown,1,Addison (Brown Line); Irving Park (Brown Line),3,1.4,False,True,False
+NORTH LAWNDALE,4,4,0,Pink,1,Central Park (Pink Line); Kedzie (Pink Line); Kostner (Pink Line); Pulaski (Pink Line),4,2.11,False,True,False
+NORTH PARK,0,0,0,,0,,0,0.0,False,False,False
+NORWOOD PARK,1,1,1,Blue,1,Harlem (Blue Line - O'Hare Branch),1,1.52,False,True,False
+O'HARE,2,2,2,Blue,1,Cumberland (Blue Line); O'Hare (Blue Line),3,3.61,True,True,False
+OAKLAND,0,0,0,,0,,0,0.0,False,False,False
+OLD TOWN,1,1,0,"Brown, Purple",2,Sedgwick (Brown & Purple lines),1,1.1,True,True,False
+PORTAGE PARK,0,0,0,,0,,1,1.1,False,False,True
+PRINTERS ROW,0,0,0,,0,,0,0.0,False,False,False
+PULLMAN,0,0,0,,0,,0,0.0,False,False,False
+RIVER NORTH,4,3,2,"Red, Brown, Purple",3,Chicago (Brown & Purple lines); Grand (Red Line); Merchandise Mart (Brown & Purple lines); North/Clybourn (Red Line),5,2.68,True,True,False
+RIVERDALE,0,0,0,,0,,0,0.0,False,False,False
+ROGERS PARK,4,2,4,"Red, Purple, Yellow",3,"Howard (Red, Purple & Yellow lines); Jarvis (Red Line); Loyola (Red Line); Morse (Red Line)",3,1.45,False,True,False
+ROSELAND,1,1,1,Red,1,95th/Dan Ryan (Red Line),1,0.9,False,True,False
+RUSH & DIVISION,1,1,1,Red,1,Chicago (Red Line),1,0.64,True,True,False
+"SAUGANASH,FOREST GLEN",0,0,0,,0,,0,0.0,False,False,False
+SHEFFIELD & DEPAUL,1,1,1,"Red, Brown, Purple",3,"Fullerton (Red, Brown & Purple lines)",1,0.53,False,True,False
+SOUTH CHICAGO,0,0,0,,0,,0,0.0,False,False,False
+SOUTH DEERING,0,0,0,,0,,0,0.0,False,False,False
+SOUTH SHORE,0,0,0,,0,,0,0.0,False,False,False
+STREETERVILLE,0,0,0,,0,,0,0.0,False,False,False
+UKRAINIAN VILLAGE,0,0,0,,0,,0,0.0,False,False,False
+UNITED CENTER,4,3,2,"Blue, Green, Pink",3,Ashland (Green & Pink lines); Damen (Green Line); Illinois Medical District (Blue Line); Western (Blue Line - Forest Park Branch),5,3.56,False,True,False
+UPTOWN,3,3,3,"Red, Purple",2,Argyle (Red Line); Lawrence (Red Line); Wilson (Red & Purple lines),3,1.44,False,True,False
+WASHINGTON HEIGHTS,0,0,0,,0,,0,0.0,False,False,False
+WASHINGTON PARK,1,1,0,Green,1,Garfield (Green Line),3,1.64,False,True,False
+WEST ELSDON,1,1,0,Orange,1,Pulaski (Orange Line),1,1.11,False,True,False
+WEST LAWN,0,0,0,,0,,0,0.0,False,False,False
+WEST LOOP,5,3,3,"Blue, Green, Pink",3,Clinton (Blue Line); Clinton (Green & Pink lines); Morgan (Green & Pink lines); Racine (Blue Line); UIC-Halsted (Blue Line),6,3.68,True,True,False
+WEST PULLMAN,0,0,0,,0,,0,0.0,False,False,False
+WEST RIDGE,0,0,0,,0,,0,0.0,False,False,False
+WEST TOWN,3,0,3,Blue,1,Chicago (Blue Line); Division (Blue Line); Grand (Blue Line),2,1.29,True,True,False
+WICKER PARK,1,0,1,Blue,1,Damen (Blue Line),2,1.4,False,True,False
+WOODLAWN,2,2,0,Green,1,Cottage Grove (Green Line); King Drive (Green Line),1,0.5,False,True,False
+WRIGLEYVILLE,1,0,1,Red,1,Sheridan (Red Line),0,0.0,False,True,False
