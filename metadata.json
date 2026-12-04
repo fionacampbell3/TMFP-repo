@@ -252,8 +252,8 @@
                 {
                     "@type": "dcat:Distribution",
                     "title": "Chicago Food Deserts with CTA (merged)",
-                    "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/food_deserts_with_cta.csv",
-                    "downloadURL": "https://raw.githubusercontent.com/fionacampbell3/TMFP-repo/main/merged_data/food_deserts_with_cta.csv",
+                    "accessURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/food_deserts.csv",
+                    "downloadURL": "https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/food_deserts.csv",
                     "mediaType": "text/csv",
                     "format": "CSV"
                 }
