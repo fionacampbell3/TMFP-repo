@@ -7,7 +7,6 @@ files = [
     "chicago_health.csv",
     "neighborhood_boundaries.csv",
     "chicago_community_areas.geojson"
-    #add more 8 total??
 ]
 
 with open("hashes.txt", "w") as output:
