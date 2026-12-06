@@ -6,7 +6,7 @@ import pandas as pd
 from shapely import wkt
 from shapely.geometry import Point, shape
 
-os.makedirs("cleaned", exist_ok=True)
+os.makedirs("cleaned_data", exist_ok=True)
 
 LINE_COLS = {"RED": "red", "BLUE": "blue", "G": "green", "BRN": "brown",
              "P": "purple", "Y": "yellow", "Pnk": "pink", "O": "orange"}
@@ -16,7 +16,7 @@ def clean_name(s):
     return re.sub(r"\s+", " ", str(s)).strip().upper()
 
 
-ca_geo = json.load(open("ext/chicago_community_areas.geojson"))
+ca_geo = json.load(open("raw_data/chicago_community_areas.geojson"))
 community_areas = []
 for f in ca_geo["features"]:
     name = clean_name(f["properties"]["community"])
@@ -31,7 +31,7 @@ for f in ca_geo["features"]:
 ca_df = pd.DataFrame(community_areas)
 assert len(ca_df) == 77
 
-nb = pd.read_csv("neighborhood_boundaries.csv")
+nb = pd.read_csv("raw_data/neighborhood_boundaries.csv")
 nb["geom"] = nb["the_geom"].apply(wkt.loads)
 nb["neighborhood"] = nb["PRI_NEIGH"].apply(clean_name)
 assert len(nb) == 98
@@ -46,7 +46,7 @@ def locate(lat, lon):
             n.neighborhood.iloc[0] if len(n) else pd.NA)
 
 
-stops = pd.read_csv("CTA_train.csv")
+stops = pd.read_csv("raw_data/CTA_train.csv")
 
 coords = stops["Location"].str.strip().str.extract(r"\(\s*([-\d.]+)\s*,\s*([-\d.]+)\s*\)")
 stops["lat"] = coords[0].astype(float)
@@ -82,7 +82,7 @@ stations = stations[["station_id", "station_name", "station_full_name", "lat", "
                      "community_area_num", "community_area", "neighborhood", "in_chicago",
                      "ada_accessible", "num_lines", "lines_served", "num_platform_stops",
                      *LINE_COLS.values()]].sort_values("station_id")
-stations.to_csv("cleaned/cta_stations_cleaned.csv", index=False)
+stations.to_csv("cleaned_data/cta_stations_cleaned.csv", index=False)
 
 
 def summarise(df, key):
@@ -111,7 +111,7 @@ by_ca["has_cta_rail"] = by_ca.cta_station_count > 0
 by_ca["cta_stations_per_sq_mi"] = (by_ca.cta_station_count / by_ca.area_sq_mi).round(3)
 by_ca["area_sq_mi"] = by_ca.area_sq_mi.round(3)
 by_ca = by_ca.sort_values("community_area_num")
-by_ca.to_csv("cleaned/cta_by_community_area.csv", index=False)
+by_ca.to_csv("cleaned_data/cta_by_community_area.csv", index=False)
 
 by_nb = nb[["neighborhood"]].merge(
     summarise(in_city.dropna(subset=["neighborhood"]), "neighborhood"),
@@ -121,10 +121,10 @@ for c in ["cta_station_count", "cta_ada_station_count", "cta_lines_count"]:
 by_nb[["cta_lines_served", "cta_station_names"]] = by_nb[
     ["cta_lines_served", "cta_station_names"]].fillna("")
 by_nb["has_cta_rail"] = by_nb.cta_station_count > 0
-by_nb.sort_values("neighborhood").to_csv("cleaned/cta_by_neighborhood.csv", index=False)
+by_nb.sort_values("neighborhood").to_csv("cleaned_data/cta_by_neighborhood.csv", index=False)
 
 
-rail = pd.read_csv("CTA_RailLines.csv")
+rail = pd.read_csv("raw_data/CTA_RailLines.csv")
 assert (rail.Name == rail.Field_1).all() and (rail.Name == rail.LINES).all()
 rail = rail.drop(columns=["Z", "SHAPE", "Field_1", "LINES"]).rename(columns={
     "X": "lon", "Y": "lat", "Name": "lines", "ALT_LEGEND": "alt_legend", "BRANCH": "branch",
@@ -135,11 +135,11 @@ rail["segment_length_mi"] = (rail.segment_length_ft / 5280).round(3)
 rail[["community_area_num", "community_area", "neighborhood"]] = rail.apply(
     lambda r: pd.Series(locate(r.lat, r.lon)), axis=1)
 rail["community_area_num"] = rail["community_area_num"].astype("Int64")
-rail.to_csv("cleaned/cta_raillines_cleaned.csv", index=False)
+rail.to_csv("cleaned_data/cta_raillines_cleaned.csv", index=False)
 
 
-health = pd.read_csv("chicago_health_cleaned.csv")
-grocery = pd.read_csv("Grocery_Stores.csv")
+health = pd.read_csv("cleaned_data/chicago_health_cleaned.csv")
+grocery = pd.read_csv("raw_data/Grocery_Stores.csv")
 h_keys = set(zip(health.GEOID, health.Name.apply(clean_name)))
 g_keys = set(zip(grocery["COMMUNITY AREA"], grocery["COMMUNITY AREA NAME"].apply(clean_name)))
 c_keys = set(zip(by_ca.community_area_num, by_ca.community_area))
