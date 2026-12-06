@@ -200,7 +200,7 @@ Licenses: https://lapi.transitchicago.com/developers/terms/
 
 ## Data Cleaning:
 
-- The cleaned neighborhood boundaries dataset can be found [here](https://uofi.app.box.com/file/2637415470970)
+- The cleaned neighborhood boundaries dataset can be found [here](https://uofi.box.com/s/ztyjg59qzduqcerpap55h9hi6sbb62od)
 - The cleaned grocery stores dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/cleaned_data/grocery_stores_cleaned.csv)  
 - The cleaned Chicago health dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/1985f846929c053edc60d0f5f9d8cd676eb207a8/cleaned_data/chicago_health_cleaned.csv)  
 - The cleaned CTA ‘L’ stops dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/cleaned_data/cta_stations_cleaned.csv)  
