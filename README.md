@@ -60,15 +60,15 @@ Our group is interested in investigating food accessibility across all 77 neighb
 
 Given this information, we have decided to deepen our understanding of the food deserts in Chicago through the following research questions: 
 
-1. Which specific Chicago community areas have the lowest access to grocery stores relative to population?*
+*1. Which specific Chicago community areas have the lowest access to grocery stores relative to population?*
 
-2. Are food desert community areas correlated to community areas with poorer health?*
+*2. Are food desert community areas correlated to community areas with poorer health?*
 
-3. What demographic factors are similar across all food desert community areas?*
+*3. What demographic factors are similar across all food desert community areas?*
 
-4. How does wealth affect grocery store density?*
+*4. How does wealth affect grocery store density?*
 
-5. Is there a correlation between access to public transportation and grocery store access?*
+*5. Is there a correlation between access to public transportation and grocery store access?*
 
 During our analysis we found many important results. First, Edison Park, the Loop, Mount Greenwood, Lake View, and Norwood Park have the lowest grocery store access of Chicago's 77 community areas. Geographically, these neighborhoods are spread across Chicago, letting us compare how food access differs between car-oriented neighborhoods on the city's edge and dense, walkable neighborhoods near downtown. We found that higher-income community areas, like Edison Park, tend to have fewer grocery stores per 10,000 residents than lower-income areas (correlation of -0.310). This could be due to greater car access, which lets residents more easily reach stores in other neighborhoods. CTA rail station density and grocery store density showed only a weak negative correlation (-0.176). There were also several relationships between low food access and health outcomes. The clearest was life expectancy (75.89 vs. 79.58 years), with a negative correlation of -0.412. Low-food-access community areas also had a higher poverty rate (23.97% vs. 17.14%), a higher percentage of people of color (80.21% vs. 71.22%), and lower income ($33,605 vs. $48,093).
 
