@@ -230,6 +230,44 @@ We cleaned both CTA datasets in OpenRefine. In the ‘L’ Stops dataset, we per
 
 ## Findings:
 
+- The python script to create all visualizations and analyses can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/cc921a6231c1018de19c5aa242b5e699af779b33/data_analysis_and_visualizations/VisualizationsFindingsScript.py)
+- Visualization 1 can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/6d34c35a310c782304f5ad149d0a216c8251277b/data_analysis_and_visualizations/Visualization1.png)
+- Visualization 2 can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/6d34c35a310c782304f5ad149d0a216c8251277b/data_analysis_and_visualizations/Visualization2.png)
+- Visualization 3 can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/6d34c35a310c782304f5ad149d0a216c8251277b/data_analysis_and_visualizations/Visualization3.png)
+- Visualization 4 can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/6d34c35a310c782304f5ad149d0a216c8251277b/data_analysis_and_visualizations/Visualization4.png)
+- Visualization 5 can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/6d34c35a310c782304f5ad149d0a216c8251277b/data_analysis_and_visualizations/Visualization5.png)
+- All artifacts mentioned above can be found in the folder [data_analysis_and_visualizations](https://github.com/fionacampbell3/TMFP-repo/tree/168755ad635e7c951458aed09bb13ea94cd6c12f/data_analysis_and_visualizations) 
+
+### Research Question 1: Which specific Chicago neighborhoods have the lowest access to grocery stores relative to population?
+
+The analysis found that Edison Park has the lowest grocery store access among the 77 Chicago community areas, with zero grocery stores recorded in 2026 despite a population of 11,521 residents. The STORE_COUNT column, which reflects 2019 data, shows it had one grocery store then, meaning access has declined. However, Edison Park is a smaller, more car-oriented neighborhood, so residents may easily drive to grocery stores in other neighborhoods. Other neighborhoods with few grocery stores relative to population include the Loop, Mount Greenwood, Lake View, and Norwood Park. Note that we compared the number of grocery stores to population rather than land area, which may also be a factor.
+
+![Visualization 1](data_analysis_and_visualizations/Visualization1.png)
+
+### Research Question 2: Are food desert neighborhoods correlated with neighborhoods that have poorer health?
+
+Our analysis found several relationships between low food access and health. The strongest was with life expectancy, with a negative correlation of about -0.412, suggesting that community areas with higher low-food-access rates tended to have lower life expectancies. Low food access also had a slight negative correlation with the rate of residents reporting good overall health (-0.263). However, it had a positive correlation with routine checkup rates (0.278) and with the percentage of residents worried about running out of food (0.303), suggesting that limited food access may be correlated with greater food insecurity in these community areas.
+
+![Visualization 2](data_analysis_and_visualizations/Visualization2.png)
+
+### Research Question 3: What demographic factors are similar across all food desert neighborhoods?
+
+Our team grouped the 20 community areas with the highest low-food-access rate and compared them to the other 57. The low-food-access group had a higher average poverty rate (23.97% vs. 17.14%) and a higher percentage of people of color (80.21% vs. 71.22%). These patterns suggest that areas with higher low-food-access rates also tend to face greater economic hardship, pointing to socioeconomic inequalities across Chicago neighborhoods, as shown in Figure 1 below.
+
+![Visualization 3](data_analysis_and_visualizations/Visualization3.png)
+
+### Research Question 4: How does wealth affect grocery store density?
+
+The analysis found a negative correlation between per capita income and grocery store density, about -0.310. This suggests that higher-income neighborhoods tend to have fewer grocery stores per 10,000 residents than lower-income areas, so wealthier neighborhoods do not necessarily have greater grocery store density. Car access could play a role in this finding. However, this says nothing about the quality, size, affordability, or variety of the grocery stores available.
+
+![Visualization 4](data_analysis_and_visualizations/Visualization4.png)
+
+### Research Question 5: What is the correlation between access to public transportation and grocery store access?
+
+The analysis found a weak negative correlation between CTA rail stations and grocery store density (about -0.176) and between CTA stations and low food access rates (about -0.254). These results suggest that community areas with more CTA stations have a slight tendency toward lower grocery store density and lower low-food-access rates. However, these correlations are weak, so transit access is not a strong indicator of food deserts in Chicago.
+
+![Visualization 5](data_analysis_and_visualizations/Visualization5.png)
+
 ## Future Work:
 
 The findings on Chicago's food deserts open the door to similar analysis in other major U.S. cities. By looking into cities across the country, like New York City, Los Angeles, and Houston, we can evaluate how the correlations found in Chicago hold when assessed across larger geographical spaces and what load factors are the most influential in each space. Transportation is one clear avenue that could be further explored. For example, Los Angeles and Houston are both more robustly built around cars, while New York City and Chicago have more densely walkable areas and more public transit, which contributes to higher urban living trends. We could compare how this correlates to grocery store accessibility and see the effects on the health and living standards of a range of residents to gain a more comprehensive understanding of where food deserts may exist and the demographic of people most affected. 
