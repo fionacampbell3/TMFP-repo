@@ -76,7 +76,7 @@ Overall, there seem to be many correlations between health, income, percentage o
 
 ## Data Profile:
 
-- The raw neighborhood boundaries dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/neighborhood_boundaries.csv) 
+- The raw neighborhood boundaries dataset can be found [here](https://uofi.box.com/s/ztyjg59qzduqcerpap55h9hi6sbb62od)
 - The raw grocery stores dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/Grocery_Stores.csv) 
 - The raw Chicago health dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/chicago_health.csv) 
 - The raw CTA ‘L’ stops dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/CTA_train.csv) 
