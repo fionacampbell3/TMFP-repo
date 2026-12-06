@@ -76,6 +76,87 @@ Overall, there seem to be many correlations between health, income, percentage o
 
 ## Data Profile:
 
+- The raw neighborhood boundaries dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/neighborhood_boundaries.csv) 
+- The raw grocery stores dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/Grocery_Stores.csv) 
+- The raw Chicago health dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/chicago_health.csv) 
+- The raw CTA ‘L’ stops dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/CTA_train.csv) 
+- The raw CTA Rail lines dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/CTA_RailLines.csv) 
+- The raw Chicago community areas geojson dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/chicago_community_areas.geojson) 
+- All datasets mentioned above can be found in the folder [raw_data](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/raw_data)
+  
+### Neighborhood Boundaries
+This [neighborhood boundaries dataset](https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/neighborhood_boundaries.csv), published by data.cityofchicago.org, is a geographic dataset that includes the coordinate boundaries of 98 neighborhoods in Chicago. It is formatted in CSV, meaning it is simple, tabular data. Specific attributes include the primary neighborhood name, alternative or secondary name, the area coordinates, and the size of the neighborhood. Additionally, we are able to see when the record was last updated, allowing us to use the most relevant information as possible. This dataset provides us with the geographic foundation for comparing grocery store accessibility across various neighborhoods. While it is dated to 2012, the size and boundaries of the neighborhoods have remained the same, ensuring the dataset is still relevant. We have used this dataset to gather information on the primary 77 community areas that are located within Chicago boundaries. This dataset is found in the cleaned_data folder in the repository, named neighborhood_boundaries_cleaned.csv. The City of Chicago website permits use of this data and does not contain personal information. The website also provides a disclaimer that the information may not represent every resident in the area and may contain inaccurate or outdated information, which results in the same being true for our complete dataset.
+
+Citation: Neighborhoods_2012 b. (2012, December 18). Data.Gov; data.cityofchicago.org. http://catalog.data.gov/dataset/neighborhoods_2012b 
+
+Link to raw file in repo: ‌https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/raw_data/neighborhood_boundaries.csv
+
+Link to cleaned file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/cleaned_data/neighborhood_boundaries_cleaned.csv 
+
+Licenses: https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html
+
+### Grocery Stores
+
+This dataset, [Number of Grocery Stores per Neighborhood Area](https://github.com/fionacampbell3/TMFP-repo/blob/main/raw_data/Grocery_Stores.csv) by the City of Chicago database, is a geographic dataset that shows each grocery store within Chicago, as well as the community area number, address, and other location information about the store. It is presented in CSV format, a simple tabular form allowing for easy manipulation. It has 506 rows, each row representing a single grocery store in Chicago, alongside its location, license number, and community area it resides in. This dataset was last updated in 2019, so its timeliness is slightly dated, though it is still relatively accurate. This dataset was used to provide a count of all grocery stores in one particular community area, resulting in a list of community areas as well as the number of grocery stores within the area listed in the dataset. The dataset is present in the cleaned_data folder in the repository, titled grocery_stores_cleaned.csv. The City of Chicago website permits use of this data and does not contain personal information. The website also provides a disclaimer that the information may not represent every resident in the area and may contain inaccurate or outdated information, which results in the same being true for our complete dataset.
+
+Citation: Number of Grocery Stores per Neighborhood Area | City of Chicago | Data Portal. (2018). Cityofchicago.Org. https://data.cityofchicago.org/Community-Economic-Development/Number-of-Grocery-Stores-per-Neighborhood-Area/693r-hjdi
+
+Link to raw file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/main/raw_data/Grocery_Stores.csv
+
+Link to cleaned file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/grocery_stores_cleaned.csv
+
+Licenses: https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html
+
+### Chicago Health Atlas
+
+The Chicago Health Atlas is a publicly accessible data platform developed through a collaboration between the Chicago Department of Public Health and the University of Illinois Chicago School of Public Health. The platform allows users to compare health-related data across different time periods and communities throughout Chicago. The [Chicago Health](https://github.com/fionacampbell3/TMFP-repo/blob/main/raw_data/chicago_health.csv) dataset is organized into categories such as clinical care, physical environment, socioeconomic factors, health behaviors, and demographics. This information can be visualized through scatterplots, maps, charts, and tables, allowing for comparisons across various indicators. Through the platform's "Places" tab, we can specifically look into Chicago neighborhoods, providing an opportunity to integrate this information with our City of Chicago Neighborhoods dataset. This would allow us to identify neighborhoods negatively affected by health and socioeconomic factors that may contribute to limited food accessibility. Additionally, the platform features a "Chicago Neighborhood Dashboard," organized into eight pillars with indicators like neighborhood safety and life expectancy. These measures provide further insight into broader patterns of public health and community well-being over time. This data is being used according to the licensing terms provided in the Chicago Health Atlas website.
+
+Citation: Chicago Health Atlas. (2023). Chicagohealthatlas.Org. https://chicagohealthatlas.org/
+
+Link to raw file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/main/raw_data/chicago_health.csv
+
+Link to cleaned file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/chicago_health_cleaned.csv
+
+Licenses: https://chicagohealthatlas.org/manage/terms/
+
+### Transit Chicago Data (CTA) System Information List of 'L' Stops
+
+We used two Chicago Transit Authority (CTA) datasets, both published on the City of Chicago Data Portal. They cover the 'L' rail system, which is Chicago's elevated and subway trains. One of the two are CTA – System Information – List of ‘L’ Stops [CTA_train.csv](https://github.com/fionacampbell3/TMFP-repo/blob/main/raw_data/CTA_train.csv). It is a CSV with 302 rows and 16 columns. Each row is one stop: a single platform and direction at a station, so most stations appear twice and transfer stations appear four times. Columns include a stop ID, a direction, three versions of the station name, a station ID (MAP_ID), an ADA accessibility flag, and eight true/false columns for which lines stop there (Red, Blue, Green, Brown, Purple, Yellow, Pink, Orange), and a Location column holding the latitude and longitude as text. In total it covers 144 stations.
+
+Citation: Chicago Transit Authority. (n.d.). Open Data from the CTA. Chicago Transit Authority. https://www.transitchicago.com/data/
+
+Link to raw file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/main/raw_data/CTA_train.csv
+
+Link to cleaned file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/cta_stations_cleaned.csv 
+
+Licenses: https://lapi.transitchicago.com/developers/terms/
+
+### Transit Chicago Data (CTA) 'L' Rail Lines
+
+The 2nd CTA dataset is CTA – ‘L’ (Rail) Lines [CTA_RailLines.csv](https://github.com/fionacampbell3/TMFP-repo/blob/main/raw_data/CTA_RailLines.csv). It is a CSV with 153 rows and 14 columns. Each row is one segment of track between two stations (for example, "Fullerton to Armitage"). Columns give the lines running on the segment, the branch, whether it is subway or elevated, its length in feet, whether it has 24-hour "owl" service, and one X/Y coordinate point that labels the segment.
+
+Citation: Chicago Transit Authority. (n.d.). Open Data from the CTA. Chicago Transit Authority. https://www.transitchicago.com/data/
+
+Link to raw file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/main/raw_data/CTA_RailLines.csv
+
+Link to cleaned file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/main/cleaned_data/cta_raillines_cleaned.csv
+
+Licenses: https://lapi.transitchicago.com/developers/terms/
+
+### City of Chicago – Boundaries – Community Areas
+
+[chicago_community_areas.geojson]( https://github.com/fionacampbell3/TMFP-repo/blob/main/raw_data/chicago_community_areas.geojson) is a GeoJSON file with the boundary polygons of Chicago's 77 community areas, along with each area's number, name, and size. We added it because the Health Atlas and Grocery Stores datasets are both organized by community area, while neither CTA file says which area a station is in. With these polygons, we could place every station in its community area by its coordinates.
+
+On the topic of ethical constraints, the CTA data describes public infrastructure and contains no personal information. Both CTA datasets and the community area boundaries are published by the City of Chicago under the Data Portal Terms of Use. These allow public use and redistribution with attribution and provide the data "as is" with no warranty. The data covers rail only, so it understates transit access in areas served mainly by buses. This data is being used according to the licensing terms provided in the CTA website, as this is a derivative work of the data provided.
+
+Citation: Chicago Transit Authority. (n.d.). Open Data from the CTA. Chicago Transit Authority. https://www.transitchicago.com/data/
+
+Link to raw file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/main/raw_data/chicago_community_areas.geojson
+
+Link to cleaned file in repo: https://github.com/fionacampbell3/TMFP-repo/edit/main/cleaned_data/chicago_community_areas.geojson
+
+Licenses: https://lapi.transitchicago.com/developers/terms/
+
 ## Data Quality:
 
 ## Data Cleaning:
