@@ -29,7 +29,7 @@
 
 # Artifact Groups
 
-## Data Collection and Acquisition:
+## Data Acquisition and Integrity:
 
 - The script for data acquisition can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/3def9f40ac194ee4e743325e5bf44abdaa727f3a/data_acquisition_and_integrity/DataAcquisition.py)
 - The script for data integrity checksum can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/3def9f40ac194ee4e743325e5bf44abdaa727f3a/data_acquisition_and_integrity/DataIntegrityChecksum.py)
