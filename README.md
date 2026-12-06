@@ -25,6 +25,17 @@ In addition, subway transit and walking were the main forms of transportation re
 
 ## Challenges:
 
+One of the challenges we encountered throughout the beginning of this project has been finding a more relevant grocery store dataset for Chicago. As mentioned in the “Datasets” section from Milestone 2’s Project Plan, after looking into the dataset we chose, we found that it is much more focused than products over grocery store locations and is not relevant to our project. Therefore, we found a much more relevant dataset on the number of Chicago grocery stores per neighborhood area.
+Another challenge we had was the grocery store dataset not having a clear way to count the number of stores in the same neighborhood. We decided to add another column to be able to match this to the neighborhood boundary dataset and get an accurate count of how many grocery store options people have, given they are in a certain neighborhood. 
+
+Another challenge was data acquisition with the Chicago Health Atlas dataset. All other datasets were easily acquired through GET requests or direct HTTPS CSV links. The Chicago Health Atlas dataset had neither of these. It needed a POST request with a JSON body and more extensive manual acquisition using the inspect element on the source. In addition, this dataset’s attributes were chosen customarily through the website. This made it difficult coordinating with multiple versions of the dataset that were saved and used in the shared repository for reproducibility. 
+
+Another challenge we faced was the timeliness of the grocery store dataset. This is the most recent dataset available with this information, but it is from 2019. This means that the dataset is 7 years old, much older than the usual 5-year timeliness standard and older than the other datasets we combined. Because of this, we decided to make our first point of reference for grocery store counts be accessed from the Chicago Health Atlas dataset, as it had the same data, but from 2026, and left the grocery store count from 2019 to serve as a point of reference for past store counts vs. current. This is a more major limitation of the project, and we wish to make a disclaimer to not use the column “STORE_COUNT_2019” for current analysis, but rather compare food desert status in 2019 vs. 2026. 
+
+Another challenge we realized was how neighborhood boundaries may differ across multiple datasets, possibly making comparisons more difficult. These differences in geographic definitions can result in mismatched boundaries, making it challenging to accurately integrate datasets and compare variables across neighborhoods. In addition, neighborhood-level analysis may hide differences in accessibility to healthy nutritious food among highly segregated areas included in a single neighborhood. We did not have a solution for this challenge other than to acknowledge the issue while moving forward with our data integration and analyses.
+
+Another challenge we encountered was reproducibility of our project with programmed data acquisition vs. manual data acquisition. The manual way was much easier to understand, but the programmable way was crucial to understand and document for reproducibility.
+
 ## Reproducing:
 
 ## Licenses:
