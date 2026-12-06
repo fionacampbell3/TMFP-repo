@@ -1,9 +1,53 @@
 # TMFP-repo
 # Milestone 4: Final Project Submission
 
-## Title:
+## Title: Chicago Neighborhoods Food Accessibility 
 
-## Contributors: Fiona, Magdalena, Panth and Tina
+## Contributors: 
+
+### Magdalena Trzupek
+- Finding research topic and external sources
+- Finding Chicago Health dataset, Grocery Stores by Neighborhood dataset, and Neighborhood Boundaries dataset
+- Column choosing and exporting Chicago Health dataset
+- Wrote dataset profile, describing and summarizing all datasets and their relevancy to the project
+- Examining data quality (accuracy, timeliness, completeness, and consistency) of Chicago Health dataset and Grocery Stores by Neighborhood dataset
+- Included links to repo wherever necessary in data profile and data quality sections
+- Cleaning Chicago Health dataset via OpenRefine
+- Cleaning Neighborhood Boundaries dataset via OpenRefine
+- Merging Chicago Health Dataset with merged grocery stores and neighborhood boundary dataset
+- Renaming history.json files for standardization
+- Cleaning final food_deserts dataset and changing all column titles to uppercase for standardization and clarity
+- Changing all json history and dataset names for clarity and easier navigation
+- Including links wherever necessary in Final Report
+
+### Fiona Campbell
+- Added MIT license to project: open-source software licensing, solidifying original copyright and permission notices for anyone that wants to use or distribute our code 
+- Found and cited all licensing terms for all 4 major dataset entities used in the project 
+- Cleaned grocery store dataset via OpenRefine by adding neighborhood square footage, removing unnecessary columns, cleaning title case, adding grocery store count per neighborhood, and merging conflicts
+- Assisted in merging the grocery stores dataset with the Chicago Health Dataset, filling in null values with trusted sources for neighborhood square foot area
+- In charge of the timeline for the project plan and status report; made sure each team had clear responsibilities and created due dates for each task to be completed  
+- Created a group GitHub repository and staged all releases for submissions 
+- Created a data dictionary for the final food deserts data set, containing a description of each attribute, its data type, and its original data source
+- Created the metadata.json file, outlining a DCAT-US schema for metadata documentation 
+- Added a future work section regarding food desert exploration in other major US cities 
+
+### Tina Huang
+- Created and finalized all 4 data acquisition and integrity scripts/artifacts
+- Fully responsible for organization and storage section
+- Assisted in attaching and creating all 6 data visualization scripts/artifacts
+- Added a future work section regarding CTA train transportation representation
+- Helped with markdown formatting
+- Fully responsible for the challenges section 
+- Fully responsible for the pip freeze and requirement scripts for reproducibility
+- Fully responsible for the run-all python script
+
+### Panth Shah
+- Obtained the CTA datasets used throughout project
+- Cleaned the CTA datasets used throughout project
+- Parsed coordinates, collapsed 302 platform rows into 144 stations, and placed each station in its community area and neighborhood with point-in-polygon matching
+- Merged the ‘L’ stops and ‘L’ rail lines datasets by joining them on line color (24-hour service) and on community area
+- Joined the CTA table onto the combined food-deserts dataset
+- Wrote the CTA parts of the data profile, quality assessment, cleaning, reproduction, data dictionary and references
 
 ## Summary:
 
