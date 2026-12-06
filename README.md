@@ -29,7 +29,8 @@
 - Created a group GitHub repository and staged all releases for submissions 
 - Created a data dictionary for the final food deserts data set, containing a description of each attribute, its data type, and its original data source
 - Created the metadata.json file, outlining a DCAT-US schema for metadata documentation 
-- Added a future work section regarding food desert exploration in other major US cities 
+- Added a future work section regarding food desert exploration in other major US cities
+- Wrote reproducibility steps following creating a project in OpenRefine, cleaning scripts, and visualizations in the colab notebook
 
 ### Tina Huang
 - Created and finalized all 4 data acquisition and integrity scripts/artifacts
@@ -41,8 +42,7 @@
 - Fully responsible for the pip freeze and requirement scripts for reproducibility
 - Fully responsible for the run-all python script
 - Fully wrote the Data Analysis/Visualization section
-- Fully wrote the Data Acquisition and Integrity programmable primary guide steps section 
-
+- Fully wrote the Data Acquisition and Integrity programmable primary guide steps section
 
 ### Panth Shah
 - Obtained the CTA datasets used throughout project
