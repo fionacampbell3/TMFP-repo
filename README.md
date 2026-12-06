@@ -40,6 +40,9 @@
 - Fully responsible for the challenges section 
 - Fully responsible for the pip freeze and requirement scripts for reproducibility
 - Fully responsible for the run-all python script
+- Fully wrote the Data Analysis/Visualization section
+- Fully wrote the Data Acquisition and Integrity programmable primary guide steps section 
+
 
 ### Panth Shah
 - Obtained the CTA datasets used throughout project
