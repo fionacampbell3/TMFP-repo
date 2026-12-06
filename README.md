@@ -1,7 +1,7 @@
 # TMFP-repo
 # Milestone 4: Final Project Submission
 
-## Title: Chicago Neighborhoods Food Accessibility 
+## Title: Chicago Neighborhoods Food Deserts Accessibility Project
 
 ## Contributors: 
 
@@ -53,6 +53,26 @@
 - Wrote the CTA parts of the data profile, quality assessment, cleaning, reproduction, data dictionary and references
 
 ## Summary:
+
+One of the most persistent challenges surrounding America, both in urban and rural areas, is food deserts. Food deserts are geographical locations where residents have little or no access to affordable and nutritious food, often due to a lack of grocery stores and fresh produce in the neighborhood. In urban areas, this is defined as living areas where there are no groceries within a mile of the area. These food deserts often contribute to other issues such as food insecurity, health issues, and lower life expectancy and are often correlated to other socioeconomic inequalities. The city of Chicago is one of many cities that have food deserts, as food access varies dramatically across community areas. 
+
+Our group is interested in investigating food accessibility across all 77 neighborhoods, also known as community areas, of Chicago. We intend to identify which community areas are considered to be low-food-access areas and explore the correlation between Chicago food deserts and other socioeconomic factors within those same areas. In particular, we are interested in food insecurity rates, poverty, life expectancy, routine doctor checkup rate, and percentage of residents who are POC (people of color). Socioeconomic issues in America often surround wealth inequality and race, so exploring these factors and forming connections can inform policymakers of future decisions to mitigate these gaps. Having better knowledge of these issues makes it easier to combat future, similar trends and may move us forward to coming up with solutions. 
+
+Given this information, we have decided to deepen our understanding of the food deserts in Chicago through the following research questions: 
+
+1. Which specific Chicago community areas have the lowest access to grocery stores relative to population?*
+
+2. Are food desert community areas correlated to community areas with poorer health?*
+
+3. What demographic factors are similar across all food desert community areas?*
+
+4. How does wealth affect grocery store density?*
+
+5. Is there a correlation between access to public transportation and grocery store access?*
+
+During our analysis we found many important results. First, Edison Park, the Loop, Mount Greenwood, Lake View, and Norwood Park have the lowest grocery store access of Chicago's 77 community areas. Geographically, these neighborhoods are spread across Chicago, letting us compare how food access differs between car-oriented neighborhoods on the city's edge and dense, walkable neighborhoods near downtown. We found that higher-income community areas, like Edison Park, tend to have fewer grocery stores per 10,000 residents than lower-income areas (correlation of -0.310). This could be due to greater car access, which lets residents more easily reach stores in other neighborhoods. CTA rail station density and grocery store density showed only a weak negative correlation (-0.176). There were also several relationships between low food access and health outcomes. The clearest was life expectancy (75.89 vs. 79.58 years), with a negative correlation of -0.412. Low-food-access community areas also had a higher poverty rate (23.97% vs. 17.14%), a higher percentage of people of color (80.21% vs. 71.22%), and lower income ($33,605 vs. $48,093).
+
+Overall, there seem to be many correlations between health, income, percentage of people of color, and grocery store density. It is important to note these results are correlations, which do not necessarily imply causation. Additionally, our dataset's low food access calculation does not officially classify community areas as food deserts; instead, it serves as an indicator based on health and socioeconomic conditions.
 
 ## Data Profile:
 
