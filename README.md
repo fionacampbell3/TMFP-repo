@@ -294,10 +294,11 @@ Another challenge we encountered was reproducibility of our project with program
 ### Licenses:
 
 GitHub Code License: 
-- The code is released under the MIT license in the GitHub repository. Click the [LICENSE](https://github.com/fionacampbell3/TMFP-repo/blob/da2335ecfdbd4ca1710306935fa0b042814e210c/LICENSE) file in the main branch of the repository to see further details.  
+- The code is released under the MIT license in the GitHub repository. Click the [LICENSE](https://github.com/fionacampbell3/TMFP-repo/blob/da2335ecfdbd4ca1710306935fa0b042814e210c/LICENSE) file in the main branch of the repository to see further details.
+
 Neighborhoods Dataset:
 - License: City of Chicago Data Portal Terms of Use (no open license specified).
-- Source: City of Chicago, Neighborhoods 2012 (y6yq-dbs2) data.cityofchicago.org.
+- Source: City of Chicago, Neighborhoods 2012 (y6yq-dbs2), https://data.cityofchicago.org/
 
 Grocery Stores Dataset: 
 - License: Grocery Stores-2013 (53t8-wyrc), City of Chicago Data Portal. License: unspecified; use is subject to the City of Chicago Data Portal [Terms of Use](https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html)
