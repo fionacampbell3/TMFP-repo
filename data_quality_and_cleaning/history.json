@@ -1,0 +1,163 @@
+[
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Overall health status - excellent, very good, good rate (% of adults), 2023-2024",
+    "newColumnName": "OVERALL_HEALTH_STATUS",
+    "description": "Rename column Overall health status - excellent, very good, good rate (% of adults), 2023-2024 to OVERALL_HEALTH_STATUS"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Routine checkup rate (% of adults), 2023-2024 edit",
+    "newColumnName": "ROUTINE_CHECKUP_RATE",
+    "description": "Rename column Routine checkup rate (% of adults), 2023-2024 edit to ROUTINE_CHECKUP_RATE"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Uninsured rate (% of residents), 2020-2024 edit",
+    "newColumnName": "UNINSURED_RATE",
+    "description": "Rename column Uninsured rate (% of residents), 2020-2024 edit to UNINSURED_RATE"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Walkability Index, 2024 edit",
+    "newColumnName": "WALKABILITY_INDEX",
+    "description": "Rename column Walkability Index, 2024 edit to WALKABILITY_INDEX"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Grocery stores (stores), 2026",
+    "newColumnName": "NUMBER_OF_GROCERY_STORES",
+    "description": "Rename column Grocery stores (stores), 2026 to NUMBER_OF_GROCERY_STORES"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Low food access (% of residents), 2019",
+    "newColumnName": "LOW_FOOD_ACCESS_RATE",
+    "description": "Rename column Low food access (% of residents), 2019 to LOW_FOOD_ACCESS_RATE"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Worried about running out of food rate (% of adults), 2023-2024",
+    "newColumnName": "WORRIED_ABOUT_FOOD_RATE",
+    "description": "Rename column Worried about running out of food rate (% of adults), 2023-2024 to WORRIED_ABOUT_FOOD_RATE"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Per capita income, 2020-2024",
+    "newColumnName": "PER_CAPITA_INCOME",
+    "description": "Rename column Per capita income, 2020-2024 to PER_CAPITA_INCOME"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Poverty rate (% of residents), 2020-2024",
+    "newColumnName": "POVERTY_RATE",
+    "description": "Rename column Poverty rate (% of residents), 2020-2024 to POVERTY_RATE"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Life expectancy (years), 2024",
+    "newColumnName": "LIFE_EXPECTANCY",
+    "description": "Rename column Life expectancy (years), 2024 to LIFE_EXPECTANCY"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "People of color (% of residents), 2020-2024",
+    "newColumnName": "POC_RATE",
+    "description": "Rename column People of color (% of residents), 2020-2024 to POC_RATE"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "area_sq_mi",
+    "newColumnName": "AREA_SQ_MI",
+    "description": "Rename column area_sq_mi to AREA_SQ_MI"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "cta_station_count",
+    "newColumnName": "CTA_STATION_COUNT",
+    "description": "Rename column cta_station_count to CTA_STATION_COUNT"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "cta_ada_station_count",
+    "newColumnName": "CTA_ADA_STATION_COUNT",
+    "description": "Rename column cta_ada_station_count to CTA_ADA_STATION_COUNT"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "cta_24hr_station_count",
+    "newColumnName": "CTA_24HR_STATION_COUNT",
+    "description": "Rename column cta_24hr_station_count to CTA_24HR_STATION_COUNT"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "cta_lines_served",
+    "newColumnName": "CTA_LINES_SERVED",
+    "description": "Rename column cta_lines_served to CTA_LINES_SERVED"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "cta_lines_count",
+    "newColumnName": "CTA_LINES_COUNT",
+    "description": "Rename column cta_lines_count to CTA_LINES_COUNT"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "rail_segment_count",
+    "newColumnName": "RAIL_SEGMENT_COUNT",
+    "description": "Rename column rail_segment_count to RAIL_SEGMENT_COUNT"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "rail_miles_approx",
+    "newColumnName": "RAIL_MILES_APPROX",
+    "description": "Rename column rail_miles_approx to RAIL_MILES_APPROX"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "rail_has_subway",
+    "newColumnName": "RAIL_HAS_SUBWAY",
+    "description": "Rename column rail_has_subway to RAIL_HAS_SUBWAY"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "has_cta_rail_station",
+    "newColumnName": "HAS_CTA_RAIL_STATION",
+    "description": "Rename column has_cta_rail_station to HAS_CTA_RAIL_STATION"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "rail_passes_no_station",
+    "newColumnName": "RAIL_PASSES_NO_STATION",
+    "description": "Rename column rail_passes_no_station to RAIL_PASSES_NO_STATION"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "cta_stations_per_sq_mi",
+    "newColumnName": "CTA_STATIONS_PER_SQ_MI",
+    "description": "Rename column cta_stations_per_sq_mi to CTA_STATIONS_PER_SQ_MI"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "OVERALL_HEALTH_STATUS",
+    "newColumnName": "OVERALL_HEALTH_STATUS_GOOD_RATE",
+    "description": "Rename column OVERALL_HEALTH_STATUS to OVERALL_HEALTH_STATUS_GOOD_RATE"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "CTA_STATIONS_PER_SQ_MI",
+    "description": "Remove column CTA_STATIONS_PER_SQ_MI"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "STORE_COUNT",
+    "newColumnName": "STORE_COUNT_2019",
+    "description": "Rename column STORE_COUNT to STORE_COUNT_2019"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "NUMBER_OF_GROCERY_STORES",
+    "newColumnName": "STORE_COUNT_2026",
+    "description": "Rename column NUMBER_OF_GROCERY_STORES to STORE_COUNT_2026"
+  }
+]
