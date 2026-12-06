@@ -159,6 +159,45 @@ Licenses: https://lapi.transitchicago.com/developers/terms/
 
 ## Data Quality:
 
+### Neighborhood Boundaries
+
+*Accuracy:* This dataset is accurate and was tested by cross-referencing the geographic area of each neighborhood with the information available on the Chicago Cityscape website, as well as checking for missing values, data types, ranges, and consistency.
+
+*Completeness:* The neighborhood boundaries dataset was relatively complete, with some columns having missing values and having to be filled in with another source. In particular, the dataset had 9 rows that were NULL in the “NEIGH_SHAPE” columns, resulting in our team single inputting the points from a different trusted source, Chicago Cityscape, before merging, rounding to the nearest hundred thousand. 
+
+*Timeliness:* This dataset was relatively timely, being produced and published in 2012. The neighborhood boundaries do not change, considering they do not have legal significance and serve more as cultural boundaries, so they all remain relevant to this day.
+
+*Consistency:* The boundaries described in this dataset are consistent with other relevant, trustworthy sources describing neighborhood boundaries in Chicago, including Chicagocityscapes.com. Cross referencing ensured the data was consistent across sources. Not all rows in this dataset were used because they fell outside of Chicago city borders, which explains why this dataset has 98 rows but our final dataset has 77.
+
+### Grocery Stores
+
+*Accuracy:* This dataset was accurate and tested by checking for missing values, data types, ranges, and consistency. The count did differ with the number of grocery stores per neighborhood column present in the Chicago Health dataset; however, this is due to the timeliness differences. Different reporting periods count for this discrepancy. 
+
+*Completeness:* The Grocery Stores per Neighborhood Dataset was complete, with no explicitly or implicitly missing values in the relevant columns used in this project. 
+
+*Timeliness:*  This dataset has some timeliness issues. This dataset is originally from 2013, which is over a decade before we found and analyzed this dataset. However, it has since been updated, last being updated in 2019. This is still 7 years old data, which may no longer reflect grocery store counts present in Chicago. This is a significant limitation, and the results in this dataset serve as a point of reference. 
+
+*Consistency:* This dataset was tested for consistency by cross-referencing with other datasets, including the Chicago Health Atlas dataset that included a column showing the number of grocery stores in 2026 as well. While there were some differences in the number of grocery stores, they were attributed to the timelines of the dataset. Not all the data would be relevant anymore, and it more so serves as a point of reference for the number of grocery stores during this time period.
+
+
+### Chicago Health
+*Accuracy:* This dataset was accurate. This dataset was sourced from the Health Atlas Website, which is run by the Chicago Department of Public Health (CDPH), the Cook County Department of Public Health, the PHAME Center at UIC, and Metopio, all very highly regarded data sources known for accuracy and ethical collection methods.
+
+*Completeness:* The Chicago Health Atlas dataset was very complete, with 100% of the rows being complete, with no explicitly or implicitly missing values in the relevant columns used in this project.
+
+*Timeliness:* The Health Atlas Dataset has varying timeliness, all from the past decade. The most dated column in this dataset was 2019 data regarding low food access. Most data were collected between 2020 and 2024. The data points chosen are not expected to change drastically over the years, so they are still considered valuable, with the understanding that small changes can exist. The exact data collection years of each column are provided in the data dictionary.
+
+*Consistency:* The consistency of this dataset is slightly varied, though not significantly, because several columns of data were collected at different times; they are presented underneath the same data, which may result in slight variations in the relevance of data. Things may have changed in the several-year difference of the data being collected.
+
+### CTA
+*Accuracy:* This dataset was accurate and tested by cross-referencing the coordinates as to whether they fall within the Chicago area. After matching stations to community areas, we spot-checked well-known stations to check for correctness. Both CTA datasets come straight from the CTA through the City of Chicago Data Portal, so they are an authoritative source for station locations and line service.
+
+*Completeness:* Neither CTA file has any blank values. The data has three gaps in coverage. First, neither file has a community area or neighborhood column, so it cannot be joined to the other datasets as downloaded. We derived the key from the station coordinates. Second, the data covers the ‘L’ system but not CTA buses. 35 of the 77 community areas have no ‘L’ station, but they are not without public transit. This limits what we can conclude for those areas. Lastly, 20 stations are outside Chicago, so they have no community area. They are kept in the station file but left out of the area counts.
+
+*Timeliness:* The ‘L’ Stops dataset was last updated on November 19, 2025, so it is current. It includes the newest station, Damen on the Green Line, which opened in 2024. The rail lines file was last updated in 2022. Rail lines rarely change, so this has little effect on our analysis. Stations planned for the future, such as the Red Line Extension, are not in either file. Of all our sources, the CTA data is among the most recent. It is newer than the 2019 grocery store data, so transit access is measured at a later point in time than grocery access.
+
+*Consistency:* The CTA data had several consistency problems, both within the files and across our datasets. The stops file has one row per platform and direction rather than one per station, so counting rows would double-count stations. Station names are not unique either, so only the station ID (MAP_ID) reliably identifies a station. Across datasets, the Health Atlas and Grocery Stores files are organized by Chicago's 77 community areas, while the boundaries file uses 98 neighborhoods. Joining on names also fails for O’Hare due to spelling variations, so we join the CTA data on the community area number, which is the same in all three datasets. One part of the data was consistent: the 24-hour service flags in the rail-lines file agreed with each other, since every segment shared by several lines was marked 24 hours exactly when at least one of its lines ran 24 hours.
+
 ## Data Cleaning:
 
 ## Findings:
