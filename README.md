@@ -291,7 +291,28 @@ Another challenge we encountered was reproducibility of our project with program
 
 ## Reproducing:
 
-## Licenses:
+### Licenses:
+
+GitHub Code License: 
+- The code is released under the MIT license in the GitHub repository. Click the [LICENSE](https://github.com/fionacampbell3/TMFP-repo/blob/da2335ecfdbd4ca1710306935fa0b042814e210c/LICENSE) file in the main branch of the repository to see further details.  
+Neighborhoods Dataset:
+- License: City of Chicago Data Portal Terms of Use (no open license specified).
+- Source: City of Chicago, Neighborhoods 2012 (y6yq-dbs2) data.cityofchicago.org.
+
+Grocery Stores Dataset: 
+- License: Grocery Stores-2013 (53t8-wyrc), City of Chicago Data Portal. License: unspecified; use is subject to the City of Chicago Data Portal [Terms of Use](https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html)
+
+Chicago Health Atlas Data: 
+- License: Chicago Health Atlas [Terms of Use](https://chicagohealthatlas.org/manage/terms/) (User Access Agreement, last updated May 25, 2024), Metopio Inc. / Chicago Department of Public Health. Personal and internal use only; no redistribution without permission, 
+
+Transit Chicago Data: 
+- License: NITA Data Hub [Terms and Conditions](https://www.transitchicago.com/terms/). May be copied and distributed; no sale or commercial use 
+
+Open Refine: 
+- License: [BSD 3-Clause "New" or "Revised" & CC BY 4.0](https://github.com/OpenRefine/OpenRefine/blob/master/LICENSE.txt)
+
+Google Colab: 
+- License: [Free Tier](https://research.google.com/colaboratory/faq.html)
 
 ## References:
 
