@@ -91,7 +91,7 @@ Citation: Neighborhoods_2012 b. (2012, December 18). Data.Gov; data.cityofchicag
 
 Link to raw file in repo (stored in Box file due to large size) : ‌https://uofi.box.com/s/ztyjg59qzduqcerpap55h9hi6sbb62od
 
-Link to cleaned file in repo: https://github.com/fionacampbell3/TMFP-repo/blob/f718390aa919aaa37b73699f9c951f5f4a600697/cleaned_data/neighborhood_boundaries_cleaned.csv 
+Link to cleaned file in repo (stored in Box file due to large size): https://uofi.box.com/s/k7ixjrrto12gwaktpa593weq0etbfi2q
 
 Licenses: https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html
 
