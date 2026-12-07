@@ -32,7 +32,7 @@
 - Created a data dictionary for the final food deserts data set, containing a description of each attribute, its data type, and its original data source
 - Created the metadata.json file, outlining a DCAT-US schema for metadata documentation 
 - Added a future work section regarding food desert exploration in other major US cities
-- Wrote reproducibility steps following creating a project in OpenRefine, cleaning scripts, and visualizations in the colab notebook
+- Wrote reproducibility steps following how to use both 'run all' scripts to replicate the project on your local device 
 - Aided in troubleshooting scripts
 
 ### Tina Huang
