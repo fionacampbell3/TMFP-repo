@@ -365,7 +365,29 @@ Run both scripts from the main "TMFP-repo" folder. Choose one of the following o
 
 ## References:
 
+#### Datasets
 
+Chicago Department of Public Health. (2023). *Chicago Health Atlas* [Data set]. https://chicagohealthatlas.org/
+
+Chicago Transit Authority. (n.d.). *Open data from the CTA*. https://www.transitchicago.com/data/
+
+Chicago Transit Authority. (2022). *CTA – 'L' (rail) lines* [Data set]. City of Chicago Data Portal. https://data.cityofchicago.org/d/xbyr-jnvx
+
+Chicago Transit Authority. (2025). *CTA – System information – List of 'L' stops* [Data set]. City of Chicago Data Portal. https://data.cityofchicago.org/d/8pix-ypme
+
+City of Chicago. (n.d.). *Boundaries – Community areas* [Data set]. City of Chicago Data Portal. https://data.cityofchicago.org/d/igwz-8jzy
+
+City of Chicago. (2012). *Neighborhoods_2012b* [Data set]. Data.gov. https://catalog.data.gov/dataset/neighborhoods_2012b
+
+City of Chicago. (2018). *Number of grocery stores per neighborhood area* [Data set]. City of Chicago Data Portal. https://data.cityofchicago.org/d/693r-hjdi
+
+#### Software
+
+Google. (n.d.). *Google Colaboratory* [Computer software]. https://colab.research.google.com/
+
+Microsoft. (2026). *Visual Studio Code* [Computer software]. https://code.visualstudio.com/
+
+OpenRefine. (YEAR). *OpenRefine* (Version 3.10.0) [Computer software]. https://openrefine.org/
 
 # Artifact Groups
 
