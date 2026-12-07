@@ -39,8 +39,8 @@
 - Added a future work section regarding CTA train transportation representation
 - Helped with markdown formatting
 - Fully responsible for the challenges section 
-- Fully responsible for the pip freeze and requirement scripts for reproducibility
-- Fully responsible for the run-all python script
+- Fully responsible for the pip freeze and requirement.txt for reproducibility
+- Fully responsible for the run-all python script and completing workflow automation and provenance section
 - Fully wrote the Data Analysis/Visualization section
 - Fully wrote the Data Acquisition and Integrity programmable primary guide steps section
 
