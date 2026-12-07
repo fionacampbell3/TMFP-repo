@@ -325,8 +325,8 @@ Run both scripts from the main "TMFP-repo" folder. Choose one of the following o
 - Charts from script #2 appear directly below the cell
 
 ### Script Descriptions
-- Run-all script #1** ("1_run_all.py") covers data acquisition, data integrity, and data cleaning.
-- Run-all script #2** ("2_run_all.py") runs the data analysis and visualizations on the OpenRefine-cleaned output.
+- Run-all script #1 ("1_run_all.py") covers data acquisition, data integrity, and data cleaning.
+- Run-all script #2 ("2_run_all.py") runs the data analysis and visualizations on the OpenRefine-cleaned output.
 - More information can be found in the Workflow Automation and Provenance section below. 
 
 ### Troubleshooting
