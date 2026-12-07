@@ -6,7 +6,7 @@ import geopandas as gpd
 
 df = pd.read_csv('merged_data/4_food_deserts.csv')
 # Calculate grocery stores per 10,000 residents
-df["Grocery_Rate"] = (df["NUMBER_OF_GROCERY_STORES"] / df["POPULATION"]) * 10000
+df["Grocery_Rate"] = (df["STORE_COUNT_2026"] / df["POPULATION"]) * 10000
 # Calculate CTA rail stations per square mile
 df["CTA_Station_Density"] = (df["CTA_STATION_COUNT"] / df["AREA_SQ_MI"])
 # Set visualization style
@@ -18,7 +18,7 @@ print("Visualization 1: Which specific neighborhoods have the lowest access to g
 print("Finding 1: Edison Park has the lowest grocery store rate, with 0 grocery stores per 10,000 residents based on the dataset's grocery count.")
 lowest_grocery_access = df.sort_values(by="Grocery_Rate",ascending=True)
 #10 community areas with the lowest grocery access
-lowest_grocery_access[["NAME", "POPULATION", "NUMBER_OF_GROCERY_STORES", "Grocery_Rate"]].head(10)
+lowest_grocery_access[["NAME", "POPULATION", "STORE_COUNT_2026", "Grocery_Rate"]].head(10)
 #10 community areas with the lowest grocery access
 lowest_10 = lowest_grocery_access.head(10)
 sns.set_theme(style="white", font_scale=1.05)
