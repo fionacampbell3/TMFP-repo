@@ -302,38 +302,38 @@ Another challenge we encountered was reproducibility of our project with program
 - VS Code with the Python and Jupyter extensions
 
 ### Clone the Repository
-- Enter “git clone https://github.com/fionacampbell3/TMFP-repo.git” in your terminal
-- Enter “cd TMFP-repo” in your terminal
+- Enter **git clone https://github.com/fionacampbell3/TMFP-repo.git** in your terminal
+- Enter **cd TMFP-repo** in your terminal
 
 ### Requirements
-- Enter: “python -m venv venv” in your terminal if using Windows device
-- Enter: “python3 -m venv venv” in your terminal if using Windows device
-- Enter: “source venv/bin/activate” in your terminal
-- Enter: “pip install -r requirements.txt” in your terminal
+- Enter: **python -m venv venv** in your terminal if using Windows device
+- Enter: **python3 -m venv venv** in your terminal if using MacOS device
+- Enter: **source venv/bin/activate** in your terminal
+- Enter: **pip install -r requirements.txt** in your terminal
 
 ### Run-All Scripts
-Run both scripts from the main "TMFP-repo" folder. Choose one of the following options: 
+Run both scripts from the main **TMFP-repo** folder. Choose one of the following options: 
 ### OPTION A: From Your Terminal
-- Enter: “python workflow_automation_and_provenance/1_run_all.py” into your terminal
-- Enter: “python workflow_automation_and_provenance/2_run_all.py” into your terminal 
-- Charts from script #2 open in separate windows
+- Enter: **python workflow_automation_and_provenance/1_run_all.py** into your terminal
+- Enter: **python workflow_automation_and_provenance/2_run_all.py** into your terminal 
+- *Charts from script #2 open in separate windows*
 ### OPTION B: Jupyter Notebook in VS Code
-- In VS Code, go to File → Open Folder… and open the "TMFP-repo" folder
-- Create a new Jupyter notebook (File → New File… → Jupyter Notebook) and save it inside the "TMFP-repo" folder
-- Click ‘Select Kernel’ (top right) → Python Environments → choose venv ("venv/bin/python").
-- Click the ‘+Code’ button and run the following command: %run workflow_automation_and_provenance/1_run_all.py
-- Open a new cell and run: %run workflow_automation_and_provenance/2_run_all.py 
-- Charts from script #2 appear directly below the cell
+- In VS Code, go to **File** → **Open Folder…** → and open the **TMFP-repo** folder
+- Create a new Jupyter notebook (**File** → **New File…** → **Jupyter Notebook**) and save it inside the **TMFP-repo** folder
+- Click **Select Kernel** (top right) → **Python Environments** → choose **venv** (**venv/bin/python**).
+- Click the **+Code** button and run the following command: **%run workflow_automation_and_provenance/1_run_all.py**
+- Open a new cell and run: **%run workflow_automation_and_provenance/2_run_all.py**
+- *Charts from script #2 appear directly below the cell*
 
 ### Script Descriptions
-- Run-all script #1 ("1_run_all.py") covers data acquisition, data integrity, and data cleaning.
-- Run-all script #2 ("2_run_all.py") runs the data analysis and visualizations on the OpenRefine-cleaned output.
+- Run-all script #1 (**1_run_all.py**) covers data acquisition, data integrity, and data cleaning.
+- Run-all script #2 (**2_run_all.py**) runs the data analysis and visualizations on the OpenRefine-cleaned output.
 - More information can be found in the Workflow Automation and Provenance section below. 
 
 ### Troubleshooting
-- "command not found: python": (macOS): use "python3" to create the venv. After activating it, "python" works.
-- "503 Service Unavailable" or "400 Bad Request" from data.cityofchicago.org: the City of Chicago data portal is temporarily unavailable. Wait a few minutes and run script #1 again.
-- Running cells with 'venv' requires the ipykernel package": run "pip install ipykernel" with the venv active, or click "Install" when VS Code prompts you
+- **command not found: python**: (macOS): use **python3** to create the venv. After activating it, "python" works.
+- **503 Service Unavailable** or **400 Bad Request** from data.cityofchicago.org: the City of Chicago data portal is temporarily unavailable. Wait a few minutes and run script #1 again.
+- Running cells with **'venv'** requires the ipykernel package: run **pip install ipykernel** with the venv active, or click **Install** when VS Code prompts you
 
 
 
