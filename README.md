@@ -361,7 +361,7 @@ Run both scripts from the main "TMFP-repo" folder. Choose one of the following o
 - License: [Free Tier](https://research.google.com/colaboratory/faq.html)
 
 *VS Code:*
-- Microsoft Software License: https://code.visualstudio.com/
+- Microsoft Software License: https://code.visualstudio.com/license
 
 ## References:
 
