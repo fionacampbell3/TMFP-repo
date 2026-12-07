@@ -291,6 +291,49 @@ Another challenge we encountered was reproducibility of our project with program
 
 ## Reproducing:
 
+### System Requirements
+- MacOS/Linux/Windows
+- Python 3.13 or higher
+- about 100 MB of disk space
+- Internet Access
+- VS Code with the Python and Jupyter extensions
+
+### Clone the Repository
+- Enter “git clone https://github.com/fionacampbell3/TMFP-repo.git” in your terminal
+- Enter “cd TMFP-repo” in your terminal
+
+### Requirements
+- Enter: “python -m venv venv” in your terminal if using Windows device
+- Enter: “python3 -m venv venv” in your terminal if using Windows device
+- Enter: “source venv/bin/activate” in your terminal
+- Enter: “pip install -r requirements.txt” in your terminal
+
+### Run-All Scripts
+Run both scripts from the main "TMFP-repo" folder. Choose one of the following options: 
+### OPTION A: From Your Terminal
+- Enter: “python workflow_automation_and_provenance/1_run_all.py” into your terminal
+- Enter: “python workflow_automation_and_provenance/2_run_all.py” into your terminal 
+- Charts from script #2 open in separate windows
+### OPTION B: Jupyter Notebook in VS Code
+- In VS Code, go to File → Open Folder… and open the "TMFP-repo" folder
+- Create a new Jupyter notebook (File → New File… → Jupyter Notebook) and save it inside the "TMFP-repo" folder
+- Click ‘Select Kernel’ (top right) → Python Environments → choose venv ("venv/bin/python").
+- Click the ‘+Code’ button and run the following command: %run workflow_automation_and_provenance/1_run_all.py
+- Open a new cell and run: %run workflow_automation_and_provenance/2_run_all.py 
+- Charts from script #2 appear directly below the cell
+
+### Script Descriptions
+- Run-all script #1** ("1_run_all.py") covers data acquisition, data integrity, and data cleaning.
+- Run-all script #2** ("2_run_all.py") runs the data analysis and visualizations on the OpenRefine-cleaned output.
+- More information can be found in the Workflow Automation and Provenance section below. 
+
+### Troubleshooting
+- "command not found: python": (macOS): use "python3" to create the venv. After activating it, "python" works.
+- "503 Service Unavailable" or "400 Bad Request" from data.cityofchicago.org: the City of Chicago data portal is temporarily unavailable. Wait a few minutes and run script #1 again.
+- Running cells with 'venv' requires the ipykernel package": run "pip install ipykernel" with the venv active, or click "Install" when VS Code prompts you
+
+
+
 ### Licenses:
 
 *GitHub Code License:* 
@@ -359,7 +402,7 @@ Another challenge we encountered was reproducibility of our project with program
 - The MIT license can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/5e222d47b277e8cdfdbbc4977fa5504305759634/LICENSE)
 - The requirements.txt can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/6482df9e974c09c5c2edb9beb001d7797d2f0853/requirements.txt)
   
-5 folders were created in relation to the artifact groups [data acquisition and integrity](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/data_acquisition_and_integrity), [data analysis and visualizations](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/data_analysis_and_visualizations), [data quality and cleaning](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/data_quality_and_cleaning), [workflow automation and provenance](https://github.com/fionacampbell3/TMFP-repo/tree/8717807faa554cf65037bb15f10e28ce3398a2d1/workflow_automation_and_provenance),and [metadata and data documentation](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/metadata_and_data_documentation). Aside from these, 3 other folders were created for [raw data](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/raw_data), [cleaned data](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/cleaned_data), and [merged data](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/merged_data). Folder names were kept all lowercase with underscores represented as spaces for consistency. The merged folder includes every merged dataset version and json histories we built upon, both numbered in order starting from 1 to 4, to complete the final integrated dataset: [4_food_deserts.csv](https://github.com/fionacampbell3/TMFP-repo/blob/b50faf3b3a0cf77465192f5b2db43ffedfd52383/merged_data/4_food_deserts.csv). All past milestones along with the [MIT license](https://github.com/fionacampbell3/TMFP-repo/blob/5e222d47b277e8cdfdbbc4977fa5504305759634/LICENSE) and [requirements.txt](https://github.com/fionacampbell3/TMFP-repo/blob/6482df9e974c09c5c2edb9beb001d7797d2f0853/requirements.txt) were left in the main branch of the repository for primary access.
+5 folders were created in relation to the artifact groups [data acquisition and integrity](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/data_acquisition_and_integrity), [data analysis and visualizations](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/data_analysis_and_visualizations), [data quality and cleaning](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/data_quality_and_cleaning), [workflow automation and provenance](https://github.com/fionacampbell3/TMFP-repo/tree/8717807faa554cf65037bb15f10e28ce3398a2d1/workflow_automation_and_provenance),and [metadata and data documentation](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/metadata_and_data_documentation). Aside from these, 3 other folders were created for [raw data](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/raw_data), [cleaned data](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/cleaned_data), and [merged data](https://github.com/fionacampbell3/TMFP-repo/tree/b50faf3b3a0cf77465192f5b2db43ffedfd52383/merged_data). Folder names were kept all lowercase with underscores represented as spaces for consistency. The merged folder includes every merged dataset version and json histories we built upon, both numbered in order starting from 1 to 4, to complete the final integrated dataset: [4_food_deserts.csv](https://github.com/fionacampbell3/TMFP-repo/blob/b50faf3b3a0cf77465192f5b2db43ffedfd52383/merged_data/4_food_deserts.csv). All past milestones along with the [MIT license](https://github.com/fionacampbell3/TMFP-repo/blob/5e222d47b277e8cdfdbbc4977fa5504305759634/LICENSE) and [requirements.txt](https://github.com/fionacampbell3/TMFP-repo/blob/5f9bb6bd4cf12162adcbf9e6e6d00b2fad0f8b5b/requirements.txt) were left in the main branch of the repository for primary access.
 
 ## Data Integration Merging:
 - The 1st merged JSON history can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/1_history_neighorhoods_grocery_merge.json)
@@ -379,7 +422,7 @@ We then merged the datasets in Openrefine by adding a column to the grocery stor
 We then merged the combined grocery store and neighborhood boundary dataset with the Chicago Health dataset. We added a column to the health dataset on the community name key again, and added the “STORE_COUNT” and “NEIGH_AREA” columns to this dataset in order to create a dataset that included how big the neighborhood is, how many stores it has, and the health information of citizens living in the neighborhood. History of this merge can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/2_history_grocery_neighborhood_health_merge.json) or in the folder merged_data. It is titled 2_history_grocery_neighborhood_health_merge.json, in order to show this was the 2nd merge step, as well as describe which two datasets were merged in this part. The merged dataset for this part can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/2_neighborhood_boundaries_grocery_stores_chicago_health.csv) or in the folder merged_data, titled 2_neighborhood_boundaries_grocery_stores_chicago_health.csv. It is defined by the datasets merged, as well as the step.
 
 Next, we merged the two CTA datasets into one. This took two OpenRefine steps, and each has its own operation history. In the first step, we created a project named "cta_stations_merged" from [cta_stations_cleaned.csv](https://github.com/fionacampbell3/TMFP-repo/blob/ac2bcef16c1939cf5419fe10aa7932c0f82d73ce/cleaned_data/cta_stations_cleaned.csv) and applied the history "3_history_cta_stations_merge.json". This step joins each station to the rail lines dataset by line color. It uses rail segments that carry only one line to find which lines run 24 hours (Red and Blue), then adds a "has_24hr_service" column showing whether each station is served by one of those lines. The history can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/ac2bcef16c1939cf5419fe10aa7932c0f82d73ce/merged_data/3_history_cta_stations_merge.json), and the resulting dataset, can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/ac2bcef16c1939cf5419fe10aa7932c0f82d73ce/merged_data/3_cta_stations_merged.csv). In the second step, we created a project named "cta_combined_by_community_area" from the [City's list of community areas](https://data.cityofchicago.org/resource/igwz-8jzy.csv?$select=area_numbe,community,shape_area) and applied the history [4_history_cta_community_areas_merge.json](). This step counts the stations and rail segments in each community area, producing one row for each of the 77 community areas, and we exported it as "4_cta_combined_by_community_area.csv". Both files are in the merged_data folder. Each file name starts with its merge step number and then names the datasets combined in that step. 
-# maggie update this parragraph pls ^
+# maggie or panth update this parragraph pls ^
 
 Finally, we joined the CTA data onto the combined grocery, boundaries, and health dataset. We matched on the community area number (“GEOID” from the health dataset, “community_area_num” in the CTA dataset) rather than the name, because names differ between sources (for example, "O'HARE" versus "OHARE"). This is the only time we needed to use our backup key in order to merge a dataset. We used a left join so all 77 community areas are kept, and the 35 areas with no “L” station receive zeros instead of being dropped. The final dataset, “food_deserts.csv,” has 77 rows with grocery, health, and transit information for every community area.  History of this merge can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/4_food_deserts_merge_clean.json) or in the folder merged_data.  It is titled 4_history_food_deserts_merge_clean.json, in order to show this was the last merge step, as well as show that both merging and last minute cleaning occurred during this step. The merged dataset for this part can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/4_food_deserts.csv) or in the folder merged_data, titled 4_food_deserts.csv It is defined by the step, as well as the fact that this is our final dataset.
 
@@ -415,11 +458,11 @@ Finally, we joined the CTA data onto the combined grocery, boundaries, and healt
 
 
 ## Workflow Automation and Provenance:
-- The 1st run-all python script to can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/workflow_automation_and_provenance/1_run_all.py)
-- The 2nd run-all python script can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/workflow_automation_and_provenance/2_run_all.py) 
+- The 1st run-all python script to can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/5f9bb6bd4cf12162adcbf9e6e6d00b2fad0f8b5b/workflow_automation_and_provenance/1_run_all.py)
+- The 2nd run-all python script can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/5f9bb6bd4cf12162adcbf9e6e6d00b2fad0f8b5b/workflow_automation_and_provenance/2_run_all.py) 
 - All scripts mentioned above can be found in the folder [workflow_automation_and_provenance](https://github.com/fionacampbell3/TMFP-repo/tree/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/workflow_automation_and_provenance) 
 
-The first workflow automation script covers data acquisition through data cleaning. The following scripts are ran in order: [DataAcquisition.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_acquisition_and_integrity/DataAcquisition.py), [DataIntegrityHashSHA256.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_acquisition_and_integrity/DataIntegrityHashSHA256.py), [DataIntegrityChecksum.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_acquisition_and_integrity/DataIntegrityChecksum.py), and [DataIntegrityChecksum.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_quality_and_cleaning/history_cta_cleaning.py). The rest of data cleaning and merging are completely covered in the OpenRefine JSON history files. The second workflow automation script covers the cleaned OpenRefine output through data analysis. The following script is ran: [VisualizationsFindingsScript.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_analysis_and_visualizations/VisualizationsFindingsScript.py)
+The first workflow automation script covers data acquisition through data cleaning. The following scripts are ran in order: [DataAcquisition.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_acquisition_and_integrity/DataAcquisition.py), [DataIntegrityHashSHA256.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_acquisition_and_integrity/DataIntegrityHashSHA256.py), [DataIntegrityChecksum.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_acquisition_and_integrity/DataIntegrityChecksum.py), and [history_cta_cleaning.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_quality_and_cleaning/history_cta_cleaning.py). The rest of data cleaning and merging are completely covered in the OpenRefine JSON history files. The second workflow automation script covers the cleaned OpenRefine output through data analysis. The following script is ran: [VisualizationsFindingsScript.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_analysis_and_visualizations/VisualizationsFindingsScript.py)
 
 ## Metadata and Data Documentation:
 - The data dictionary can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f2c87e6ee3dca403844785f5ec35c4952bdd46d8/metadata_and_data_documentation/datadictionary.md)
