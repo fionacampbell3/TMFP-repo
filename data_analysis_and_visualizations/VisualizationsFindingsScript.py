@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import geopandas as gpd
 
-df = pd.read_csv('4_food_deserts.csv')
+df = pd.read_csv('merged_data/4_food_deserts.csv')
 # Calculate grocery stores per 10,000 residents
 df["Grocery_Rate"] = (df["NUMBER_OF_GROCERY_STORES"] / df["POPULATION"]) * 10000
 # Calculate CTA rail stations per square mile
