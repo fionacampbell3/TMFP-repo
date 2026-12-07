@@ -302,27 +302,27 @@ Another challenge we encountered was reproducibility of our project with program
 - VS Code with the Python and Jupyter extensions
 
 ### Clone the Repository
-- Enter **git clone https://github.com/fionacampbell3/TMFP-repo.git** in your terminal
-- Enter **cd TMFP-repo** in your terminal
+- Enter **'git clone https://github.com/fionacampbell3/TMFP-repo.git'** in your terminal
+- Enter **'cd TMFP-repo'** in your terminal
 
 ### Requirements
-- Enter: **python -m venv venv** in your terminal if using Windows device
-- Enter: **python3 -m venv venv** in your terminal if using MacOS device
-- Enter: **source venv/bin/activate** in your terminal
-- Enter: **pip install -r requirements.txt** in your terminal
+- Enter: **'python -m venv venv'** in your terminal if using Windows device
+- Enter: **'python3 -m venv venv'** in your terminal if using MacOS device
+- Enter: **'source venv/bin/activate'** in your terminal
+- Enter: **'pip install -r requirements.txt'** in your terminal
 
 ### Run-All Scripts
 Run both scripts from the main **TMFP-repo** folder. Choose one of the following options: 
 ### OPTION A: From Your Terminal
-- Enter: **python workflow_automation_and_provenance/1_run_all.py** into your terminal
-- Enter: **python workflow_automation_and_provenance/2_run_all.py** into your terminal 
+- Enter: **'python workflow_automation_and_provenance/1_run_all.py'** into your terminal
+- Enter: **'python workflow_automation_and_provenance/2_run_all.py'** into your terminal 
 - *Charts from script #2 open in separate windows*
 ### OPTION B: Jupyter Notebook in VS Code
 - In VS Code, go to **File** → **Open Folder…** → and open the **TMFP-repo** folder
 - Create a new Jupyter notebook (**File** → **New File…** → **Jupyter Notebook**) and save it inside the **TMFP-repo** folder
 - Click **Select Kernel** (top right) → **Python Environments** → choose **venv** (**venv/bin/python**).
-- Click the **+Code** button and run the following command: **%run workflow_automation_and_provenance/1_run_all.py**
-- Open a new cell and run: **%run workflow_automation_and_provenance/2_run_all.py**
+- Click the **+Code** button and run the following command: **'%run workflow_automation_and_provenance/1_run_all.py'**
+- Open a new cell and run: **'%run workflow_automation_and_provenance/2_run_all.py'**
 - *Charts from script #2 appear directly below the cell*
 
 ### Script Descriptions
