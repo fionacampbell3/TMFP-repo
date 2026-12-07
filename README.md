@@ -387,7 +387,7 @@ Google. (n.d.). *Google Colaboratory* [Computer software]. https://colab.researc
 
 Microsoft. (2026). *Visual Studio Code* [Computer software]. https://code.visualstudio.com/
 
-OpenRefine. (YEAR). *OpenRefine* (Version 3.10.0) [Computer software]. https://openrefine.org/
+OpenRefine. (2012). *OpenRefine* (Version 3.10.0) [Computer software]. https://openrefine.org/
 
 # Artifact Groups
 
