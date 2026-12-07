@@ -6,19 +6,21 @@
 ## Contributors: 
 
 ### Magdalena Trzupek
-- Finding research topic and external sources
-- Finding Chicago Health dataset, Grocery Stores by Neighborhood dataset, and Neighborhood Boundaries dataset
-- Column choosing and exporting Chicago Health dataset
-- Wrote dataset profile, describing and summarizing all datasets and their relevancy to the project
-- Examining data quality (accuracy, timeliness, completeness, and consistency) of Chicago Health dataset and Grocery Stores by Neighborhood dataset
-- Included links to repo wherever necessary in data profile and data quality sections
-- Cleaning Chicago Health dataset via OpenRefine
-- Cleaning Neighborhood Boundaries dataset via OpenRefine
-- Merging Chicago Health Dataset with merged grocery stores and neighborhood boundary dataset
-- Renaming history.json files for standardization
+- Found research topic and external sources
+- Mobilized team for regular meetings regarding project
+- Developed all research questions for dataset
+- Found Chicago Health dataset, Grocery Stores by Neighborhood dataset, and Neighborhood Boundaries dataset
+- Chose columns and exported Chicago Health dataset
+- Fully responsible for dataset profile section, describing and summarizing all datasets and their relevancy to the project
+- Fully responsible for data quality (accuracy, timeliness, completeness, and consistency) sections of Chicago Health dataset, Grocery Stores by Neighborhood, and Neighborhoods Boundaries dataset
+- Included links to README wherever file was references in data profile, data quality, cleaning, and merging sections
+- Cleaned Chicago Health dataset via OpenRefine, fixing column titles and clarifying information
+- Cleaned Neighborhood Boundaries dataset via OpenRefine, handing missing values and clarifying information
+- Merged Chicago Health Dataset with merged Grocery Stores and Neighborhood Boundary dataset
+- Renamed all OpenRefine history, data merge, and data cleaning file for standardization and clarity
 - Cleaning final food_deserts dataset and changing all column titles to uppercase for standardization and clarity
-- Changing all json history and dataset names for clarity and easier navigation
-- Including links wherever necessary in Final Report
+- Fully responsible for Data Analysis and Visualization coding section, creating all visualizations and writing out all significant statistical information
+- Assisted in rewriting Data Cleaning section for clarity and additional context
 
 ### Fiona Campbell
 - Added MIT license to project: open-source software licensing, solidifying original copyright and permission notices for anyone that wants to use or distribute our code 
@@ -406,7 +408,7 @@ Run both scripts from the main "TMFP-repo" folder. Choose one of the following o
 
 ## Data Integration Merging:
 - The 1st merged JSON history can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/1_history_neighorhoods_grocery_merge.json)
-- The 1st merged dataset can be found [here](github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/1_neighborhood_grocery_merged.csv)
+- The 1st merged dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/b50faf3b3a0cf77465192f5b2db43ffedfd52383/merged_data/1_neighborhood_grocery_merged.csv)
 - The 2nd merged JSON history can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/2_history_grocery_neighborhood_health_merge.json)
 - The 2nd merged dataset can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/2_neighborhood_boundaries_grocery_stores_chicago_health.csv)
 - The 3rd merged JSON history can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/dbf1ef4d23620709a944c56a4a4ce75d299e8c7a/merged_data/3_history_cta_stations_merge.json)
@@ -417,7 +419,7 @@ Run both scripts from the main "TMFP-repo" folder. Choose one of the following o
 
 First, we merged the neighborhood_boundaries_cleaned and grocery_stores_cleaned datasets together on the neighborhood name key. We did this in order to add the column “SHAPE_AREA” from the neighborhood_boundaries_cleaned dataset into the grocery_stores_cleaned dataset. This would provide us with the area of the neighborhood, which we will then use to determine how many grocery stores there are per neighborhood. 9 of the neighborhoods in the neighborhood_boundaries_cleaned dataset were missing, so we manually imputed the square feet from the [Chicago CityScapes website](https://www.chicagocityscape.com/), a trusted site with shape_area that we could single impute. 
 
-We then merged the datasets in Openrefine by adding a column to the grocery store dataset based on the neighborhood name columns, adding the “SHAPE_AREA” column from neighborhood_boundaries_cleaned and retitling it to "NEIGH_AREA" for clarity. History of this merge can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/1_history_neighorhoods_grocery_merge.json) or in the folder merged_data. It is titled 1_history_neighborhoods_grocery_merge.json, in order to show this was the 1st merge step, as well as describe which two datasets were merged in this part. The merged dataset for this part can be found [here](github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/1_neighborhood_grocery_merged.csv) or in the folder merged_data, titled 1_neighborhood_grocery_merged.csv. It is defined by the datasets merged, as well as the step.
+We then merged the datasets in Openrefine by adding a column to the grocery store dataset based on the neighborhood name columns, adding the “SHAPE_AREA” column from neighborhood_boundaries_cleaned and retitling it to "NEIGH_AREA" for clarity. History of this merge can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/1_history_neighorhoods_grocery_merge.json) or in the folder merged_data. It is titled 1_history_neighborhoods_grocery_merge.json, in order to show this was the 1st merge step, as well as describe which two datasets were merged in this part. The merged dataset for this part can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/b50faf3b3a0cf77465192f5b2db43ffedfd52383/merged_data/1_neighborhood_grocery_merged.csv) or in the folder merged_data, titled 1_neighborhood_grocery_merged.csv. It is defined by the datasets merged, as well as the step.
 
 We then merged the combined grocery store and neighborhood boundary dataset with the Chicago Health dataset. We added a column to the health dataset on the community name key again, and added the “STORE_COUNT” and “NEIGH_AREA” columns to this dataset in order to create a dataset that included how big the neighborhood is, how many stores it has, and the health information of citizens living in the neighborhood. History of this merge can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/2_history_grocery_neighborhood_health_merge.json) or in the folder merged_data. It is titled 2_history_grocery_neighborhood_health_merge.json, in order to show this was the 2nd merge step, as well as describe which two datasets were merged in this part. The merged dataset for this part can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/main/merged_data/2_neighborhood_boundaries_grocery_stores_chicago_health.csv) or in the folder merged_data, titled 2_neighborhood_boundaries_grocery_stores_chicago_health.csv. It is defined by the datasets merged, as well as the step.
 
