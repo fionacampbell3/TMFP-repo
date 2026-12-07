@@ -412,6 +412,11 @@ Finally, we joined the CTA data onto the combined grocery, boundaries, and healt
 
 
 ## Workflow Automation and Provenance:
+- The 1st run-all python script to can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/workflow_automation_and_provenance/1_run_all.py)
+- The 2nd run-all python script can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/workflow_automation_and_provenance/2_run_all.py) 
+- All scripts mentioned above can be found in the folder [workflow_automation_and_provenance](https://github.com/fionacampbell3/TMFP-repo/tree/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/workflow_automation_and_provenance) 
+
+The first workflow automation script covers data acquisition through data cleaning. The following scripts are ran in order: [DataAcquisition.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_acquisition_and_integrity/DataAcquisition.py), [DataIntegrityHashSHA256.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_acquisition_and_integrity/DataIntegrityHashSHA256.py), [DataIntegrityChecksum.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_acquisition_and_integrity/DataIntegrityChecksum.py), and [DataIntegrityChecksum.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_quality_and_cleaning/history_cta_cleaning.py). The rest of data cleaning and merging are completely covered in the OpenRefine JSON history files. The second workflow automation script covers the cleaned OpenRefine output through data analysis. The following script is ran: [VisualizationsFindingsScript.py](https://github.com/fionacampbell3/TMFP-repo/blob/7f63bcc9d7ab1829bc7f5688d9761d6f0c004f4b/data_analysis_and_visualizations/VisualizationsFindingsScript.py)
 
 ## Metadata and Data Documentation:
 - The data dictionary can be found [here](https://github.com/fionacampbell3/TMFP-repo/blob/f2c87e6ee3dca403844785f5ec35c4952bdd46d8/metadata_and_data_documentation/datadictionary.md)
