@@ -1,0 +1,3 @@
+import subprocess
+import sys
+%run data_analysis_and_visualizations/VisualizationsFindingsScript.py
